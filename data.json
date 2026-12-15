@@ -1,19 +1,19 @@
 [
   {
-    "home": "Rajasthan United FC",
-    "away": "Bengaluru United FC",
+    "home": "Adelaide United FC",
+    "away": "Brisbane Roar FC",
     "league": "",
-    "kickoff": "12:30 MSK",
-    "dt": "2026-12-14T12:30:00+03:00",
-    "city": "Rajasthan United FC",
-    "venue": "Rajasthan United FC",
+    "kickoff": "11:30 MSK",
+    "dt": "2026-12-15T11:30:00+03:00",
+    "city": "Adelaide United FC",
+    "venue": "Adelaide United FC",
     "coords": null,
     "weather": {
-      "wind": 2.2,
+      "wind": 4.47,
       "rain": 0,
-      "temp": 23.2,
-      "desc": "clear sky",
-      "humidity": 16,
+      "temp": 22.0,
+      "desc": "overcast clouds",
+      "humidity": 46,
       "real": false
     },
     "factors": {
@@ -29,232 +29,10 @@
         "real": false
       },
       "physical": {
-        "wind": 2.2,
+        "wind": 4.47,
         "rain": 0,
-        "temp": 23.2,
-        "humidity": 16,
-        "pitch": "тяжелое",
-        "real": false
-      },
-      "psychological": {
-        "isDerby": false,
-        "derbyLevel": 0,
-        "real": false
-      },
-      "referee": {
-        "avgCards": 3.8,
-        "strictness": "средний",
-        "foulsPerGame": 26,
-        "name": "",
-        "real": false
-      },
-      "form": {
-        "xG": 1.4,
-        "xGA": 1.1,
-        "xGCross": 0.22,
-        "xGShot": 0.09,
-        "savesField": 73,
-        "conversion": 11,
-        "setPieceXG": 0.28,
-        "last5": "WWLWD",
-        "real": false
-      },
-      "historical": {
-        "h2hCorners": 8.5,
-        "h2hCards": 4.9,
-        "h2hGoals": 2.1
-      }
-    },
-    "linked": [
-      "Физика рандом — надо координаты как Bernabeu 40.4530,-3.6883 — сейчас 2.2 м/с рандом",
-      "Тактика рандом — надо парсить https://fbref.com/en/comps/12/La-Liga-Stats Team Stats — сейчас фланги 65% рандом, надо реальные 78% у Реала",
-      "Фланги 65% + низкий блок 55% + сейвы 73% + кросс точность 32% = eff 4.5 — кроссы не долетают → ТМ угловых, если PPDA 9.1 высокий → ТБ",
-      "Ветер 2.2 м/с + дождь 0мм + поле тяжелое — кроссы не долетают: -4.5 угловых, -1.0 ЖК, -0.75 xG — как Egersund-Åsane ОБОС"
-    ],
-    "preds": [
-      {
-        "icon": "🚩",
-        "title": "Угловые - 130+ факторов",
-        "pick": "ТБ 10.5 (10.7)",
-        "coeff": "1.9",
-        "detail": "Фланги 65% RANDOM + eff 4.5 + PPDA 9.1 + блок 55% + ветер 2.2 + дождь 0",
-        "reasons": [
-          "Фланги 65% база 65% +0.0",
-          "eff 4.5 база 10 2.2",
-          "Ветер 2.2 рандом"
-        ]
-      },
-      {
-        "icon": "🟨",
-        "title": "ЖК - 130+ факторов",
-        "pick": "ТМ 4.5 (3.8)",
-        "coeff": "1.85",
-        "detail": "Судья средний 3.8 RANDOM 3.2-5.2 + дерби 0/5",
-        "reasons": [
-          "Реф 3.8 RANDOM",
-          "Дерби 0/5"
-        ]
-      },
-      {
-        "icon": "⚽",
-        "title": "Голы - 130+ факторов",
-        "pick": "ТМ 2.5 (1.68)",
-        "coeff": "1.85",
-        "detail": "xG 1.4 RANDOM 1.8-3.0 vs xGA 1.1",
-        "reasons": [
-          "xG 1.4 RANDOM",
-          "H2H 2.1"
-        ]
-      }
-    ],
-    "referee": "",
-    "isDerby": false
-  },
-  {
-    "home": "Real Kashmir",
-    "away": "Mohammedan SC",
-    "league": "",
-    "kickoff": "16:00 MSK",
-    "dt": "2026-12-14T16:00:00+03:00",
-    "city": "Real Kashmir",
-    "venue": "Real Kashmir",
-    "coords": null,
-    "weather": {
-      "wind": 4.12,
-      "rain": 0.14,
-      "temp": 25.5,
-      "desc": "light rain",
-      "humidity": 84,
-      "real": false
-    },
-    "factors": {
-      "tactical": {
-        "flanks": 78,
-        "crosses": 24,
-        "crossAcc": 38,
-        "effective": 9.1,
-        "ppda": 8.2,
-        "lowBlock": 55,
-        "progPass": 62,
-        "width": 71,
-        "real": true
-      },
-      "physical": {
-        "wind": 4.12,
-        "rain": 0.14,
-        "temp": 25.5,
-        "humidity": 84,
-        "pitch": "отличное",
-        "real": false
-      },
-      "psychological": {
-        "isDerby": false,
-        "derbyLevel": 0,
-        "real": false
-      },
-      "referee": {
-        "avgCards": 3.8,
-        "strictness": "средний",
-        "foulsPerGame": 26,
-        "name": "",
-        "real": false
-      },
-      "form": {
-        "xG": 1.4,
-        "xGA": 1.1,
-        "xGCross": 0.22,
-        "xGShot": 0.09,
-        "savesField": 71,
-        "conversion": 11,
-        "setPieceXG": 0.28,
-        "last5": "WLWDD",
-        "real": false
-      },
-      "historical": {
-        "h2hCorners": 7.6,
-        "h2hCards": 5.8,
-        "h2hGoals": 3.0
-      }
-    },
-    "linked": [
-      "Физика рандом — надо координаты как Bernabeu 40.4530,-3.6883 — сейчас 4.12 м/с рандом",
-      "Тактика РЕАЛЬНАЯ — FBref FBref Real 78% — фланги 78% реальные, не рандом 58-84%",
-      "Фланги 78% + низкий блок 55% + сейвы 71% + кросс точность 38% = eff 9.1 — кроссы не долетают → ТМ угловых, если PPDA 8.2 высокий → ТБ",
-      "Ветер 4.12 м/с + дождь 0.14мм + поле отличное — кроссы не долетают: -4.5 угловых, -1.0 ЖК, -0.75 xG — как Egersund-Åsane ОБОС"
-    ],
-    "preds": [
-      {
-        "icon": "🚩",
-        "title": "Угловые - 130+ факторов",
-        "pick": "ТБ 9.5 (9.0)",
-        "coeff": "1.9",
-        "detail": "Фланги 78% REAL + eff 9.1 + PPDA 8.2 + блок 55% + ветер 4.12 + дождь 0.14",
-        "reasons": [
-          "Фланги 78% база 65% +1.3",
-          "eff 9.1 база 10 0.4",
-          "Ветер 4.12 рандом"
-        ]
-      },
-      {
-        "icon": "🟨",
-        "title": "ЖК - 130+ факторов",
-        "pick": "ТМ 4.5 (3.8)",
-        "coeff": "1.85",
-        "detail": "Судья средний 3.8 RANDOM 3.2-5.2 + дерби 0/5",
-        "reasons": [
-          "Реф 3.8 RANDOM",
-          "Дерби 0/5"
-        ]
-      },
-      {
-        "icon": "⚽",
-        "title": "Голы - 130+ факторов",
-        "pick": "ТМ 2.5 (1.68)",
-        "coeff": "1.85",
-        "detail": "xG 1.4 RANDOM 1.8-3.0 vs xGA 1.1",
-        "reasons": [
-          "xG 1.4 RANDOM",
-          "H2H 3.0"
-        ]
-      }
-    ],
-    "referee": "",
-    "isDerby": false
-  },
-  {
-    "home": "Kerala Blasters FC",
-    "away": "Punjab FC",
-    "league": "",
-    "kickoff": "17:00 MSK",
-    "dt": "2026-12-14T17:00:00+03:00",
-    "city": "Kerala Blasters FC",
-    "venue": "Kerala Blasters FC",
-    "coords": null,
-    "weather": {
-      "wind": 3.67,
-      "rain": 0,
-      "temp": 35.8,
-      "desc": "broken clouds",
-      "humidity": 45,
-      "real": false
-    },
-    "factors": {
-      "tactical": {
-        "flanks": 65,
-        "crosses": 14,
-        "crossAcc": 32,
-        "effective": 4.5,
-        "ppda": 9.1,
-        "lowBlock": 55,
-        "progPass": 50,
-        "width": 65,
-        "real": false
-      },
-      "physical": {
-        "wind": 3.67,
-        "rain": 0,
-        "temp": 35.8,
-        "humidity": 45,
+        "temp": 22.0,
+        "humidity": 46,
         "pitch": "хорошее",
         "real": false
       },
@@ -275,146 +53,35 @@
         "xGA": 1.1,
         "xGCross": 0.22,
         "xGShot": 0.09,
-        "savesField": 79,
-        "conversion": 11,
-        "setPieceXG": 0.28,
-        "last5": "WLWDD",
-        "real": false
-      },
-      "historical": {
-        "h2hCorners": 11.2,
-        "h2hCards": 4.3,
-        "h2hGoals": 1.9
-      }
-    },
-    "linked": [
-      "Физика рандом — надо координаты как Bernabeu 40.4530,-3.6883 — сейчас 3.67 м/с рандом",
-      "Тактика рандом — надо парсить https://fbref.com/en/comps/12/La-Liga-Stats Team Stats — сейчас фланги 65% рандом, надо реальные 78% у Реала",
-      "Фланги 65% + низкий блок 55% + сейвы 79% + кросс точность 32% = eff 4.5 — кроссы не долетают → ТМ угловых, если PPDA 9.1 высокий → ТБ",
-      "Ветер 3.67 м/с + дождь 0мм + поле хорошее — кроссы не долетают: -4.5 угловых, -1.0 ЖК, -0.75 xG — как Egersund-Åsane ОБОС"
-    ],
-    "preds": [
-      {
-        "icon": "🚩",
-        "title": "Угловые - 130+ факторов",
-        "pick": "ТБ 10.5 (10.2)",
-        "coeff": "1.9",
-        "detail": "Фланги 65% RANDOM + eff 4.5 + PPDA 9.1 + блок 55% + ветер 3.67 + дождь 0",
-        "reasons": [
-          "Фланги 65% база 65% +0.0",
-          "eff 4.5 база 10 2.2",
-          "Ветер 3.67 рандом"
-        ]
-      },
-      {
-        "icon": "🟨",
-        "title": "ЖК - 130+ факторов",
-        "pick": "ТМ 4.5 (3.8)",
-        "coeff": "1.85",
-        "detail": "Судья средний 3.8 RANDOM 3.2-5.2 + дерби 0/5",
-        "reasons": [
-          "Реф 3.8 RANDOM",
-          "Дерби 0/5"
-        ]
-      },
-      {
-        "icon": "⚽",
-        "title": "Голы - 130+ факторов",
-        "pick": "ТМ 2.5 (1.68)",
-        "coeff": "1.85",
-        "detail": "xG 1.4 RANDOM 1.8-3.0 vs xGA 1.1",
-        "reasons": [
-          "xG 1.4 RANDOM",
-          "H2H 1.9"
-        ]
-      }
-    ],
-    "referee": "",
-    "isDerby": false
-  },
-  {
-    "home": "Gaziantep FK",
-    "away": "Besiktas",
-    "league": "",
-    "kickoff": "20:00 MSK",
-    "dt": "2026-12-14T20:00:00+03:00",
-    "city": "Gaziantep FK",
-    "venue": "Gaziantep FK",
-    "coords": null,
-    "weather": {
-      "wind": 3.6,
-      "rain": 0,
-      "temp": 6.0,
-      "desc": "broken clouds",
-      "humidity": 76,
-      "real": false
-    },
-    "factors": {
-      "tactical": {
-        "flanks": 65,
-        "crosses": 14,
-        "crossAcc": 32,
-        "effective": 4.5,
-        "ppda": 9.1,
-        "lowBlock": 55,
-        "progPass": 50,
-        "width": 65,
-        "real": false
-      },
-      "physical": {
-        "wind": 3.6,
-        "rain": 0,
-        "temp": 6.0,
-        "humidity": 76,
-        "pitch": "отличное",
-        "real": false
-      },
-      "psychological": {
-        "isDerby": false,
-        "derbyLevel": 0,
-        "real": false
-      },
-      "referee": {
-        "avgCards": 3.8,
-        "strictness": "средний",
-        "foulsPerGame": 26,
-        "name": "",
-        "real": false
-      },
-      "form": {
-        "xG": 1.4,
-        "xGA": 1.1,
-        "xGCross": 0.22,
-        "xGShot": 0.09,
-        "savesField": 71,
+        "savesField": 66,
         "conversion": 11,
         "setPieceXG": 0.28,
         "last5": "WWLWD",
         "real": false
       },
       "historical": {
-        "h2hCorners": 9.7,
-        "h2hCards": 5.9,
-        "h2hGoals": 2.5
+        "h2hCorners": 10.8,
+        "h2hCards": 3.4,
+        "h2hGoals": 2.3
       }
     },
     "linked": [
-      "Физика рандом — надо координаты как Bernabeu 40.4530,-3.6883 — сейчас 3.6 м/с рандом",
+      "Физика рандом — надо координаты как Bernabeu 40.4530,-3.6883 — сейчас 4.47 м/с рандом",
       "Тактика рандом — надо парсить https://fbref.com/en/comps/12/La-Liga-Stats Team Stats — сейчас фланги 65% рандом, надо реальные 78% у Реала",
-      "Фланги 65% + низкий блок 55% + сейвы 71% + кросс точность 32% = eff 4.5 — кроссы не долетают → ТМ угловых, если PPDA 9.1 высокий → ТБ",
-      "Ветер 3.6 м/с + дождь 0мм + поле отличное — кроссы не долетают: -4.5 угловых, -1.0 ЖК, -0.75 xG — как Egersund-Åsane ОБОС"
+      "Фланги 65% + низкий блок 55% + сейвы 66% + кросс точность 32% = eff 4.5 — кроссы не долетают → ТМ угловых, если PPDA 9.1 высокий → ТБ",
+      "Ветер 4.47 м/с + дождь 0мм + поле хорошее — кроссы не долетают: -4.5 угловых, -1.0 ЖК, -0.75 xG — как Egersund-Åsane ОБОС"
     ],
     "preds": [
       {
         "icon": "🚩",
         "title": "Угловые - 130+ факторов",
-        "pick": "ТБ 10.5 (10.2)",
+        "pick": "ТБ 9.5 (9.9)",
         "coeff": "1.9",
-        "detail": "Фланги 65% RANDOM + eff 4.5 + PPDA 9.1 + блок 55% + ветер 3.6 + дождь 0",
+        "detail": "Фланги 65% RANDOM + eff 4.5 + PPDA 9.1 + блок 55% + ветер 4.47 + дождь 0",
         "reasons": [
           "Фланги 65% база 65% +0.0",
           "eff 4.5 база 10 2.2",
-          "Ветер 3.6 рандом"
+          "Ветер 4.47 рандом"
         ]
       },
       {
@@ -436,7 +103,7 @@
         "detail": "xG 1.4 RANDOM 1.8-3.0 vs xGA 1.1",
         "reasons": [
           "xG 1.4 RANDOM",
-          "H2H 2.5"
+          "H2H 2.3"
         ]
       }
     ],
@@ -444,20 +111,20 @@
     "isDerby": false
   },
   {
-    "home": "Kifisia",
-    "away": "OFI Crete",
+    "home": "Chanmari FC",
+    "away": "Gokulam Kerala FC",
     "league": "",
-    "kickoff": "20:00 MSK",
-    "dt": "2026-12-14T20:00:00+03:00",
-    "city": "Kifisia",
-    "venue": "Kifisia",
+    "kickoff": "13:30 MSK",
+    "dt": "2026-12-15T13:30:00+03:00",
+    "city": "Chanmari FC",
+    "venue": "Chanmari FC",
     "coords": null,
     "weather": {
-      "wind": 1.79,
+      "wind": 3.0,
       "rain": 0,
-      "temp": 9.0,
-      "desc": "few clouds",
-      "humidity": 60,
+      "temp": 18.0,
+      "desc": "",
+      "humidity": 65,
       "real": false
     },
     "factors": {
@@ -473,121 +140,10 @@
         "real": false
       },
       "physical": {
-        "wind": 1.79,
+        "wind": 3.0,
         "rain": 0,
-        "temp": 9.0,
-        "humidity": 60,
-        "pitch": "отличное",
-        "real": false
-      },
-      "psychological": {
-        "isDerby": false,
-        "derbyLevel": 0,
-        "real": false
-      },
-      "referee": {
-        "avgCards": 3.8,
-        "strictness": "средний",
-        "foulsPerGame": 26,
-        "name": "",
-        "real": false
-      },
-      "form": {
-        "xG": 1.4,
-        "xGA": 1.1,
-        "xGCross": 0.22,
-        "xGShot": 0.09,
-        "savesField": 83,
-        "conversion": 11,
-        "setPieceXG": 0.28,
-        "last5": "WLWDD",
-        "real": false
-      },
-      "historical": {
-        "h2hCorners": 9.9,
-        "h2hCards": 3.9,
-        "h2hGoals": 2.5
-      }
-    },
-    "linked": [
-      "Физика рандом — надо координаты как Bernabeu 40.4530,-3.6883 — сейчас 1.79 м/с рандом",
-      "Тактика рандом — надо парсить https://fbref.com/en/comps/12/La-Liga-Stats Team Stats — сейчас фланги 65% рандом, надо реальные 78% у Реала",
-      "Фланги 65% + низкий блок 55% + сейвы 83% + кросс точность 32% = eff 4.5 — кроссы не долетают → ТМ угловых, если PPDA 9.1 высокий → ТБ",
-      "Ветер 1.79 м/с + дождь 0мм + поле отличное — кроссы не долетают: -4.5 угловых, -1.0 ЖК, -0.75 xG — как Egersund-Åsane ОБОС"
-    ],
-    "preds": [
-      {
-        "icon": "🚩",
-        "title": "Угловые - 130+ факторов",
-        "pick": "ТБ 10.5 (10.9)",
-        "coeff": "1.9",
-        "detail": "Фланги 65% RANDOM + eff 4.5 + PPDA 9.1 + блок 55% + ветер 1.79 + дождь 0",
-        "reasons": [
-          "Фланги 65% база 65% +0.0",
-          "eff 4.5 база 10 2.2",
-          "Ветер 1.79 рандом"
-        ]
-      },
-      {
-        "icon": "🟨",
-        "title": "ЖК - 130+ факторов",
-        "pick": "ТМ 4.5 (3.8)",
-        "coeff": "1.85",
-        "detail": "Судья средний 3.8 RANDOM 3.2-5.2 + дерби 0/5",
-        "reasons": [
-          "Реф 3.8 RANDOM",
-          "Дерби 0/5"
-        ]
-      },
-      {
-        "icon": "⚽",
-        "title": "Голы - 130+ факторов",
-        "pick": "ТМ 2.5 (1.68)",
-        "coeff": "1.85",
-        "detail": "xG 1.4 RANDOM 1.8-3.0 vs xGA 1.1",
-        "reasons": [
-          "xG 1.4 RANDOM",
-          "H2H 2.5"
-        ]
-      }
-    ],
-    "referee": "",
-    "isDerby": false
-  },
-  {
-    "home": "Atalanta",
-    "away": "Genoa",
-    "league": "",
-    "kickoff": "20:30 MSK",
-    "dt": "2026-12-14T20:30:00+03:00",
-    "city": "Atalanta",
-    "venue": "Atalanta",
-    "coords": null,
-    "weather": {
-      "wind": 0.53,
-      "rain": 0.24,
-      "temp": 22.1,
-      "desc": "light rain",
-      "humidity": 96,
-      "real": false
-    },
-    "factors": {
-      "tactical": {
-        "flanks": 65,
-        "crosses": 14,
-        "crossAcc": 32,
-        "effective": 4.5,
-        "ppda": 9.1,
-        "lowBlock": 55,
-        "progPass": 50,
-        "width": 65,
-        "real": false
-      },
-      "physical": {
-        "wind": 0.53,
-        "rain": 0.24,
-        "temp": 22.1,
-        "humidity": 96,
+        "temp": 18.0,
+        "humidity": 65,
         "pitch": "хорошее",
         "real": false
       },
@@ -608,35 +164,35 @@
         "xGA": 1.1,
         "xGCross": 0.22,
         "xGShot": 0.09,
-        "savesField": 78,
+        "savesField": 67,
         "conversion": 11,
         "setPieceXG": 0.28,
         "last5": "LLDWW",
         "real": false
       },
       "historical": {
-        "h2hCorners": 8.8,
-        "h2hCards": 4.0,
-        "h2hGoals": 2.0
+        "h2hCorners": 10.4,
+        "h2hCards": 3.7,
+        "h2hGoals": 2.5
       }
     },
     "linked": [
-      "Физика рандом — надо координаты как Bernabeu 40.4530,-3.6883 — сейчас 0.53 м/с рандом",
+      "Физика рандом — надо координаты как Bernabeu 40.4530,-3.6883 — сейчас 3.0 м/с рандом",
       "Тактика рандом — надо парсить https://fbref.com/en/comps/12/La-Liga-Stats Team Stats — сейчас фланги 65% рандом, надо реальные 78% у Реала",
-      "Фланги 65% + низкий блок 55% + сейвы 78% + кросс точность 32% = eff 4.5 — кроссы не долетают → ТМ угловых, если PPDA 9.1 высокий → ТБ",
-      "Ветер 0.53 м/с + дождь 0.24мм + поле хорошее — кроссы не долетают: -4.5 угловых, -1.0 ЖК, -0.75 xG — как Egersund-Åsane ОБОС"
+      "Фланги 65% + низкий блок 55% + сейвы 67% + кросс точность 32% = eff 4.5 — кроссы не долетают → ТМ угловых, если PPDA 9.1 высокий → ТБ",
+      "Ветер 3.0 м/с + дождь 0мм + поле хорошее — кроссы не долетают: -4.5 угловых, -1.0 ЖК, -0.75 xG — как Egersund-Åsane ОБОС"
     ],
     "preds": [
       {
         "icon": "🚩",
         "title": "Угловые - 130+ факторов",
-        "pick": "ТБ 10.5 (11.3)",
+        "pick": "ТБ 10.5 (10.4)",
         "coeff": "1.9",
-        "detail": "Фланги 65% RANDOM + eff 4.5 + PPDA 9.1 + блок 55% + ветер 0.53 + дождь 0.24",
+        "detail": "Фланги 65% RANDOM + eff 4.5 + PPDA 9.1 + блок 55% + ветер 3.0 + дождь 0",
         "reasons": [
           "Фланги 65% база 65% +0.0",
           "eff 4.5 база 10 2.2",
-          "Ветер 0.53 рандом"
+          "Ветер 3.0 рандом"
         ]
       },
       {
@@ -658,7 +214,7 @@
         "detail": "xG 1.4 RANDOM 1.8-3.0 vs xGA 1.1",
         "reasons": [
           "xG 1.4 RANDOM",
-          "H2H 2.0"
+          "H2H 2.5"
         ]
       }
     ],
@@ -666,13 +222,124 @@
     "isDerby": false
   },
   {
-    "home": "FC Emmen",
-    "away": "Helmond Sport",
+    "home": "Nagaland United SC",
+    "away": "Sreenidi Deccan FC",
     "league": "",
-    "kickoff": "22:00 MSK",
-    "dt": "2026-12-14T22:00:00+03:00",
-    "city": "FC Emmen",
-    "venue": "FC Emmen",
+    "kickoff": "16:00 MSK",
+    "dt": "2026-12-15T16:00:00+03:00",
+    "city": "Nagaland United SC",
+    "venue": "Nagaland United SC",
+    "coords": null,
+    "weather": {
+      "wind": 1.35,
+      "rain": 0,
+      "temp": 9.4,
+      "desc": "few clouds",
+      "humidity": 99,
+      "real": false
+    },
+    "factors": {
+      "tactical": {
+        "flanks": 65,
+        "crosses": 14,
+        "crossAcc": 32,
+        "effective": 4.5,
+        "ppda": 9.1,
+        "lowBlock": 55,
+        "progPass": 50,
+        "width": 65,
+        "real": false
+      },
+      "physical": {
+        "wind": 1.35,
+        "rain": 0,
+        "temp": 9.4,
+        "humidity": 99,
+        "pitch": "убитое",
+        "real": false
+      },
+      "psychological": {
+        "isDerby": false,
+        "derbyLevel": 0,
+        "real": false
+      },
+      "referee": {
+        "avgCards": 3.8,
+        "strictness": "средний",
+        "foulsPerGame": 26,
+        "name": "",
+        "real": false
+      },
+      "form": {
+        "xG": 1.4,
+        "xGA": 1.1,
+        "xGCross": 0.22,
+        "xGShot": 0.09,
+        "savesField": 67,
+        "conversion": 11,
+        "setPieceXG": 0.28,
+        "last5": "WLWDD",
+        "real": false
+      },
+      "historical": {
+        "h2hCorners": 10.4,
+        "h2hCards": 4.3,
+        "h2hGoals": 2.6
+      }
+    },
+    "linked": [
+      "Физика рандом — надо координаты как Bernabeu 40.4530,-3.6883 — сейчас 1.35 м/с рандом",
+      "Тактика рандом — надо парсить https://fbref.com/en/comps/12/La-Liga-Stats Team Stats — сейчас фланги 65% рандом, надо реальные 78% у Реала",
+      "Фланги 65% + низкий блок 55% + сейвы 67% + кросс точность 32% = eff 4.5 — кроссы не долетают → ТМ угловых, если PPDA 9.1 высокий → ТБ",
+      "Ветер 1.35 м/с + дождь 0мм + поле убитое — кроссы не долетают: -4.5 угловых, -1.0 ЖК, -0.75 xG — как Egersund-Åsane ОБОС"
+    ],
+    "preds": [
+      {
+        "icon": "🚩",
+        "title": "Угловые - 130+ факторов",
+        "pick": "ТБ 10.5 (11.0)",
+        "coeff": "1.9",
+        "detail": "Фланги 65% RANDOM + eff 4.5 + PPDA 9.1 + блок 55% + ветер 1.35 + дождь 0",
+        "reasons": [
+          "Фланги 65% база 65% +0.0",
+          "eff 4.5 база 10 2.2",
+          "Ветер 1.35 рандом"
+        ]
+      },
+      {
+        "icon": "🟨",
+        "title": "ЖК - 130+ факторов",
+        "pick": "ТМ 4.5 (3.8)",
+        "coeff": "1.85",
+        "detail": "Судья средний 3.8 RANDOM 3.2-5.2 + дерби 0/5",
+        "reasons": [
+          "Реф 3.8 RANDOM",
+          "Дерби 0/5"
+        ]
+      },
+      {
+        "icon": "⚽",
+        "title": "Голы - 130+ факторов",
+        "pick": "ТМ 2.5 (1.68)",
+        "coeff": "1.85",
+        "detail": "xG 1.4 RANDOM 1.8-3.0 vs xGA 1.1",
+        "reasons": [
+          "xG 1.4 RANDOM",
+          "H2H 2.6"
+        ]
+      }
+    ],
+    "referee": "",
+    "isDerby": false
+  },
+  {
+    "home": "Al Hazem",
+    "away": "Al Qadsiah",
+    "league": "",
+    "kickoff": "17:50 MSK",
+    "dt": "2026-12-15T17:50:00+03:00",
+    "city": "Al Hazem",
+    "venue": "Al Hazem",
     "coords": null,
     "weather": {
       "wind": 3.0,
@@ -719,22 +386,22 @@
         "xGA": 1.1,
         "xGCross": 0.22,
         "xGShot": 0.09,
-        "savesField": 67,
+        "savesField": 65,
         "conversion": 11,
         "setPieceXG": 0.28,
         "last5": "LLDWW",
         "real": false
       },
       "historical": {
-        "h2hCorners": 8.6,
-        "h2hCards": 5.9,
-        "h2hGoals": 2.1
+        "h2hCorners": 7.9,
+        "h2hCards": 4.4,
+        "h2hGoals": 2.3
       }
     },
     "linked": [
       "Физика рандом — надо координаты как Bernabeu 40.4530,-3.6883 — сейчас 3.0 м/с рандом",
       "Тактика рандом — надо парсить https://fbref.com/en/comps/12/La-Liga-Stats Team Stats — сейчас фланги 65% рандом, надо реальные 78% у Реала",
-      "Фланги 65% + низкий блок 55% + сейвы 67% + кросс точность 32% = eff 4.5 — кроссы не долетают → ТМ угловых, если PPDA 9.1 высокий → ТБ",
+      "Фланги 65% + низкий блок 55% + сейвы 65% + кросс точность 32% = eff 4.5 — кроссы не долетают → ТМ угловых, если PPDA 9.1 высокий → ТБ",
       "Ветер 3.0 м/с + дождь 0мм + поле тяжелое — кроссы не долетают: -4.5 угловых, -1.0 ЖК, -0.75 xG — как Egersund-Åsane ОБОС"
     ],
     "preds": [
@@ -769,7 +436,7 @@
         "detail": "xG 1.4 RANDOM 1.8-3.0 vs xGA 1.1",
         "reasons": [
           "xG 1.4 RANDOM",
-          "H2H 2.1"
+          "H2H 2.3"
         ]
       }
     ],
@@ -777,13 +444,13 @@
     "isDerby": false
   },
   {
-    "home": "FC Volendam",
-    "away": "FC Eindhoven",
+    "home": "Al Ahli",
+    "away": "Al Ettifaq",
     "league": "",
-    "kickoff": "22:00 MSK",
-    "dt": "2026-12-14T22:00:00+03:00",
-    "city": "FC Volendam",
-    "venue": "FC Volendam",
+    "kickoff": "20:00 MSK",
+    "dt": "2026-12-15T20:00:00+03:00",
+    "city": "Al Ahli",
+    "venue": "Al Ahli",
     "coords": null,
     "weather": {
       "wind": 3.0,
@@ -830,22 +497,22 @@
         "xGA": 1.1,
         "xGCross": 0.22,
         "xGShot": 0.09,
-        "savesField": 69,
+        "savesField": 78,
         "conversion": 11,
         "setPieceXG": 0.28,
-        "last5": "WWLWD",
+        "last5": "WLWDD",
         "real": false
       },
       "historical": {
-        "h2hCorners": 9.0,
+        "h2hCorners": 10.0,
         "h2hCards": 4.6,
-        "h2hGoals": 3.0
+        "h2hGoals": 3.2
       }
     },
     "linked": [
       "Физика рандом — надо координаты как Bernabeu 40.4530,-3.6883 — сейчас 3.0 м/с рандом",
       "Тактика рандом — надо парсить https://fbref.com/en/comps/12/La-Liga-Stats Team Stats — сейчас фланги 65% рандом, надо реальные 78% у Реала",
-      "Фланги 65% + низкий блок 55% + сейвы 69% + кросс точность 32% = eff 4.5 — кроссы не долетают → ТМ угловых, если PPDA 9.1 высокий → ТБ",
+      "Фланги 65% + низкий блок 55% + сейвы 78% + кросс точность 32% = eff 4.5 — кроссы не долетают → ТМ угловых, если PPDA 9.1 высокий → ТБ",
       "Ветер 3.0 м/с + дождь 0мм + поле отличное — кроссы не долетают: -4.5 угловых, -1.0 ЖК, -0.75 xG — как Egersund-Åsane ОБОС"
     ],
     "preds": [
@@ -880,7 +547,7 @@
         "detail": "xG 1.4 RANDOM 1.8-3.0 vs xGA 1.1",
         "reasons": [
           "xG 1.4 RANDOM",
-          "H2H 3.0"
+          "H2H 3.2"
         ]
       }
     ],
@@ -888,13 +555,13 @@
     "isDerby": false
   },
   {
-    "home": "Eldense",
-    "away": "FC Andorra",
+    "home": "Chippa United",
+    "away": "AmaZulu",
     "league": "",
-    "kickoff": "22:30 MSK",
-    "dt": "2026-12-14T22:30:00+03:00",
-    "city": "Eldense",
-    "venue": "Eldense",
+    "kickoff": "20:30 MSK",
+    "dt": "2026-12-15T20:30:00+03:00",
+    "city": "Chippa United",
+    "venue": "Chippa United",
     "coords": null,
     "weather": {
       "wind": 3.0,
@@ -921,7 +588,7 @@
         "rain": 0,
         "temp": 18.0,
         "humidity": 65,
-        "pitch": "тяжелое",
+        "pitch": "отличное",
         "real": false
       },
       "psychological": {
@@ -941,23 +608,23 @@
         "xGA": 1.1,
         "xGCross": 0.22,
         "xGShot": 0.09,
-        "savesField": 81,
+        "savesField": 63,
         "conversion": 11,
         "setPieceXG": 0.28,
         "last5": "WLWDD",
         "real": false
       },
       "historical": {
-        "h2hCorners": 10.2,
-        "h2hCards": 5.1,
-        "h2hGoals": 2.1
+        "h2hCorners": 8.0,
+        "h2hCards": 5.4,
+        "h2hGoals": 3.2
       }
     },
     "linked": [
       "Физика рандом — надо координаты как Bernabeu 40.4530,-3.6883 — сейчас 3.0 м/с рандом",
       "Тактика рандом — надо парсить https://fbref.com/en/comps/12/La-Liga-Stats Team Stats — сейчас фланги 65% рандом, надо реальные 78% у Реала",
-      "Фланги 65% + низкий блок 55% + сейвы 81% + кросс точность 32% = eff 4.5 — кроссы не долетают → ТМ угловых, если PPDA 9.1 высокий → ТБ",
-      "Ветер 3.0 м/с + дождь 0мм + поле тяжелое — кроссы не долетают: -4.5 угловых, -1.0 ЖК, -0.75 xG — как Egersund-Åsane ОБОС"
+      "Фланги 65% + низкий блок 55% + сейвы 63% + кросс точность 32% = eff 4.5 — кроссы не долетают → ТМ угловых, если PPDA 9.1 высокий → ТБ",
+      "Ветер 3.0 м/с + дождь 0мм + поле отличное — кроссы не долетают: -4.5 угловых, -1.0 ЖК, -0.75 xG — как Egersund-Åsane ОБОС"
     ],
     "preds": [
       {
@@ -991,7 +658,7 @@
         "detail": "xG 1.4 RANDOM 1.8-3.0 vs xGA 1.1",
         "reasons": [
           "xG 1.4 RANDOM",
-          "H2H 2.1"
+          "H2H 3.2"
         ]
       }
     ],
@@ -999,13 +666,235 @@
     "isDerby": false
   },
   {
-    "home": "Juventus",
-    "away": "Monza",
+    "home": "Durban City",
+    "away": "Marumo Gallants",
     "league": "",
-    "kickoff": "22:45 MSK",
-    "dt": "2026-12-14T22:45:00+03:00",
-    "city": "Juventus",
-    "venue": "Juventus",
+    "kickoff": "20:30 MSK",
+    "dt": "2026-12-15T20:30:00+03:00",
+    "city": "Durban City",
+    "venue": "Durban City",
+    "coords": null,
+    "weather": {
+      "wind": 1.34,
+      "rain": 0,
+      "temp": 23.1,
+      "desc": "broken clouds",
+      "humidity": 74,
+      "real": false
+    },
+    "factors": {
+      "tactical": {
+        "flanks": 65,
+        "crosses": 14,
+        "crossAcc": 32,
+        "effective": 4.5,
+        "ppda": 9.1,
+        "lowBlock": 55,
+        "progPass": 50,
+        "width": 65,
+        "real": false
+      },
+      "physical": {
+        "wind": 1.34,
+        "rain": 0,
+        "temp": 23.1,
+        "humidity": 74,
+        "pitch": "отличное",
+        "real": false
+      },
+      "psychological": {
+        "isDerby": false,
+        "derbyLevel": 0,
+        "real": false
+      },
+      "referee": {
+        "avgCards": 3.8,
+        "strictness": "средний",
+        "foulsPerGame": 26,
+        "name": "",
+        "real": false
+      },
+      "form": {
+        "xG": 1.4,
+        "xGA": 1.1,
+        "xGCross": 0.22,
+        "xGShot": 0.09,
+        "savesField": 61,
+        "conversion": 11,
+        "setPieceXG": 0.28,
+        "last5": "WWLWD",
+        "real": false
+      },
+      "historical": {
+        "h2hCorners": 8.2,
+        "h2hCards": 4.2,
+        "h2hGoals": 1.8
+      }
+    },
+    "linked": [
+      "Физика рандом — надо координаты как Bernabeu 40.4530,-3.6883 — сейчас 1.34 м/с рандом",
+      "Тактика рандом — надо парсить https://fbref.com/en/comps/12/La-Liga-Stats Team Stats — сейчас фланги 65% рандом, надо реальные 78% у Реала",
+      "Фланги 65% + низкий блок 55% + сейвы 61% + кросс точность 32% = eff 4.5 — кроссы не долетают → ТМ угловых, если PPDA 9.1 высокий → ТБ",
+      "Ветер 1.34 м/с + дождь 0мм + поле отличное — кроссы не долетают: -4.5 угловых, -1.0 ЖК, -0.75 xG — как Egersund-Åsane ОБОС"
+    ],
+    "preds": [
+      {
+        "icon": "🚩",
+        "title": "Угловые - 130+ факторов",
+        "pick": "ТБ 10.5 (11.0)",
+        "coeff": "1.9",
+        "detail": "Фланги 65% RANDOM + eff 4.5 + PPDA 9.1 + блок 55% + ветер 1.34 + дождь 0",
+        "reasons": [
+          "Фланги 65% база 65% +0.0",
+          "eff 4.5 база 10 2.2",
+          "Ветер 1.34 рандом"
+        ]
+      },
+      {
+        "icon": "🟨",
+        "title": "ЖК - 130+ факторов",
+        "pick": "ТМ 4.5 (3.8)",
+        "coeff": "1.85",
+        "detail": "Судья средний 3.8 RANDOM 3.2-5.2 + дерби 0/5",
+        "reasons": [
+          "Реф 3.8 RANDOM",
+          "Дерби 0/5"
+        ]
+      },
+      {
+        "icon": "⚽",
+        "title": "Голы - 130+ факторов",
+        "pick": "ТМ 2.5 (1.68)",
+        "coeff": "1.85",
+        "detail": "xG 1.4 RANDOM 1.8-3.0 vs xGA 1.1",
+        "reasons": [
+          "xG 1.4 RANDOM",
+          "H2H 1.8"
+        ]
+      }
+    ],
+    "referee": "",
+    "isDerby": false
+  },
+  {
+    "home": "Kaizer Chiefs",
+    "away": "TS Galaxy FC",
+    "league": "",
+    "kickoff": "20:30 MSK",
+    "dt": "2026-12-15T20:30:00+03:00",
+    "city": "Kaizer Chiefs",
+    "venue": "Kaizer Chiefs",
+    "coords": null,
+    "weather": {
+      "wind": 1.47,
+      "rain": 0,
+      "temp": 34.8,
+      "desc": "clear sky",
+      "humidity": 25,
+      "real": false
+    },
+    "factors": {
+      "tactical": {
+        "flanks": 65,
+        "crosses": 14,
+        "crossAcc": 32,
+        "effective": 4.5,
+        "ppda": 9.1,
+        "lowBlock": 55,
+        "progPass": 50,
+        "width": 65,
+        "real": false
+      },
+      "physical": {
+        "wind": 1.47,
+        "rain": 0,
+        "temp": 34.8,
+        "humidity": 25,
+        "pitch": "отличное",
+        "real": false
+      },
+      "psychological": {
+        "isDerby": false,
+        "derbyLevel": 0,
+        "real": false
+      },
+      "referee": {
+        "avgCards": 3.8,
+        "strictness": "средний",
+        "foulsPerGame": 26,
+        "name": "",
+        "real": false
+      },
+      "form": {
+        "xG": 1.4,
+        "xGA": 1.1,
+        "xGCross": 0.22,
+        "xGShot": 0.09,
+        "savesField": 79,
+        "conversion": 11,
+        "setPieceXG": 0.28,
+        "last5": "WLWDD",
+        "real": false
+      },
+      "historical": {
+        "h2hCorners": 8.8,
+        "h2hCards": 5.6,
+        "h2hGoals": 2.6
+      }
+    },
+    "linked": [
+      "Физика рандом — надо координаты как Bernabeu 40.4530,-3.6883 — сейчас 1.47 м/с рандом",
+      "Тактика рандом — надо парсить https://fbref.com/en/comps/12/La-Liga-Stats Team Stats — сейчас фланги 65% рандом, надо реальные 78% у Реала",
+      "Фланги 65% + низкий блок 55% + сейвы 79% + кросс точность 32% = eff 4.5 — кроссы не долетают → ТМ угловых, если PPDA 9.1 высокий → ТБ",
+      "Ветер 1.47 м/с + дождь 0мм + поле отличное — кроссы не долетают: -4.5 угловых, -1.0 ЖК, -0.75 xG — как Egersund-Åsane ОБОС"
+    ],
+    "preds": [
+      {
+        "icon": "🚩",
+        "title": "Угловые - 130+ факторов",
+        "pick": "ТБ 10.5 (11.0)",
+        "coeff": "1.9",
+        "detail": "Фланги 65% RANDOM + eff 4.5 + PPDA 9.1 + блок 55% + ветер 1.47 + дождь 0",
+        "reasons": [
+          "Фланги 65% база 65% +0.0",
+          "eff 4.5 база 10 2.2",
+          "Ветер 1.47 рандом"
+        ]
+      },
+      {
+        "icon": "🟨",
+        "title": "ЖК - 130+ факторов",
+        "pick": "ТМ 4.5 (3.8)",
+        "coeff": "1.85",
+        "detail": "Судья средний 3.8 RANDOM 3.2-5.2 + дерби 0/5",
+        "reasons": [
+          "Реф 3.8 RANDOM",
+          "Дерби 0/5"
+        ]
+      },
+      {
+        "icon": "⚽",
+        "title": "Голы - 130+ факторов",
+        "pick": "ТМ 2.5 (1.68)",
+        "coeff": "1.85",
+        "detail": "xG 1.4 RANDOM 1.8-3.0 vs xGA 1.1",
+        "reasons": [
+          "xG 1.4 RANDOM",
+          "H2H 2.6"
+        ]
+      }
+    ],
+    "referee": "",
+    "isDerby": false
+  },
+  {
+    "home": "Kruger United",
+    "away": "Siwelele",
+    "league": "",
+    "kickoff": "20:30 MSK",
+    "dt": "2026-12-15T20:30:00+03:00",
+    "city": "Kruger United",
+    "venue": "Kruger United",
     "coords": null,
     "weather": {
       "wind": 3.0,
@@ -1032,7 +921,7 @@
         "rain": 0,
         "temp": 18.0,
         "humidity": 65,
-        "pitch": "хорошее",
+        "pitch": "убитое",
         "real": false
       },
       "psychological": {
@@ -1059,8 +948,8 @@
         "real": false
       },
       "historical": {
-        "h2hCorners": 8.2,
-        "h2hCards": 5.8,
+        "h2hCorners": 10.5,
+        "h2hCards": 5.4,
         "h2hGoals": 2.8
       }
     },
@@ -1068,7 +957,7 @@
       "Физика рандом — надо координаты как Bernabeu 40.4530,-3.6883 — сейчас 3.0 м/с рандом",
       "Тактика рандом — надо парсить https://fbref.com/en/comps/12/La-Liga-Stats Team Stats — сейчас фланги 65% рандом, надо реальные 78% у Реала",
       "Фланги 65% + низкий блок 55% + сейвы 76% + кросс точность 32% = eff 4.5 — кроссы не долетают → ТМ угловых, если PPDA 9.1 высокий → ТБ",
-      "Ветер 3.0 м/с + дождь 0мм + поле хорошее — кроссы не долетают: -4.5 угловых, -1.0 ЖК, -0.75 xG — как Egersund-Åsane ОБОС"
+      "Ветер 3.0 м/с + дождь 0мм + поле убитое — кроссы не долетают: -4.5 угловых, -1.0 ЖК, -0.75 xG — как Egersund-Åsane ОБОС"
     ],
     "preds": [
       {
@@ -1110,20 +999,20 @@
     "isDerby": false
   },
   {
-    "home": "Sochaux",
-    "away": "Montpellier",
+    "home": "Mamelodi Sundowns",
+    "away": "Sekhukhune United FC",
     "league": "",
-    "kickoff": "22:45 MSK",
-    "dt": "2026-12-14T22:45:00+03:00",
-    "city": "Sochaux",
-    "venue": "Sochaux",
+    "kickoff": "20:30 MSK",
+    "dt": "2026-12-15T20:30:00+03:00",
+    "city": "Mamelodi Sundowns",
+    "venue": "Mamelodi Sundowns",
     "coords": null,
     "weather": {
-      "wind": 3.25,
+      "wind": 2.72,
       "rain": 0,
-      "temp": 7.2,
-      "desc": "overcast clouds",
-      "humidity": 92,
+      "temp": 27.4,
+      "desc": "scattered clouds",
+      "humidity": 48,
       "real": false
     },
     "factors": {
@@ -1139,121 +1028,10 @@
         "real": false
       },
       "physical": {
-        "wind": 3.25,
+        "wind": 2.72,
         "rain": 0,
-        "temp": 7.2,
-        "humidity": 92,
-        "pitch": "тяжелое",
-        "real": false
-      },
-      "psychological": {
-        "isDerby": false,
-        "derbyLevel": 0,
-        "real": false
-      },
-      "referee": {
-        "avgCards": 3.8,
-        "strictness": "средний",
-        "foulsPerGame": 26,
-        "name": "",
-        "real": false
-      },
-      "form": {
-        "xG": 1.4,
-        "xGA": 1.1,
-        "xGCross": 0.22,
-        "xGShot": 0.09,
-        "savesField": 62,
-        "conversion": 11,
-        "setPieceXG": 0.28,
-        "last5": "WLWDD",
-        "real": false
-      },
-      "historical": {
-        "h2hCorners": 8.8,
-        "h2hCards": 6.0,
-        "h2hGoals": 2.4
-      }
-    },
-    "linked": [
-      "Физика рандом — надо координаты как Bernabeu 40.4530,-3.6883 — сейчас 3.25 м/с рандом",
-      "Тактика рандом — надо парсить https://fbref.com/en/comps/12/La-Liga-Stats Team Stats — сейчас фланги 65% рандом, надо реальные 78% у Реала",
-      "Фланги 65% + низкий блок 55% + сейвы 62% + кросс точность 32% = eff 4.5 — кроссы не долетают → ТМ угловых, если PPDA 9.1 высокий → ТБ",
-      "Ветер 3.25 м/с + дождь 0мм + поле тяжелое — кроссы не долетают: -4.5 угловых, -1.0 ЖК, -0.75 xG — как Egersund-Åsane ОБОС"
-    ],
-    "preds": [
-      {
-        "icon": "🚩",
-        "title": "Угловые - 130+ факторов",
-        "pick": "ТБ 10.5 (10.4)",
-        "coeff": "1.9",
-        "detail": "Фланги 65% RANDOM + eff 4.5 + PPDA 9.1 + блок 55% + ветер 3.25 + дождь 0",
-        "reasons": [
-          "Фланги 65% база 65% +0.0",
-          "eff 4.5 база 10 2.2",
-          "Ветер 3.25 рандом"
-        ]
-      },
-      {
-        "icon": "🟨",
-        "title": "ЖК - 130+ факторов",
-        "pick": "ТМ 4.5 (3.8)",
-        "coeff": "1.85",
-        "detail": "Судья средний 3.8 RANDOM 3.2-5.2 + дерби 0/5",
-        "reasons": [
-          "Реф 3.8 RANDOM",
-          "Дерби 0/5"
-        ]
-      },
-      {
-        "icon": "⚽",
-        "title": "Голы - 130+ факторов",
-        "pick": "ТМ 2.5 (1.68)",
-        "coeff": "1.85",
-        "detail": "xG 1.4 RANDOM 1.8-3.0 vs xGA 1.1",
-        "reasons": [
-          "xG 1.4 RANDOM",
-          "H2H 2.4"
-        ]
-      }
-    ],
-    "referee": "",
-    "isDerby": false
-  },
-  {
-    "home": "Hull City",
-    "away": "Tottenham Hotspur",
-    "league": "",
-    "kickoff": "23:00 MSK",
-    "dt": "2026-12-14T23:00:00+03:00",
-    "city": "Hull City",
-    "venue": "Hull City",
-    "coords": null,
-    "weather": {
-      "wind": 5.66,
-      "rain": 0,
-      "temp": 9.9,
-      "desc": "broken clouds",
-      "humidity": 91,
-      "real": false
-    },
-    "factors": {
-      "tactical": {
-        "flanks": 65,
-        "crosses": 14,
-        "crossAcc": 32,
-        "effective": 4.5,
-        "ppda": 9.1,
-        "lowBlock": 55,
-        "progPass": 50,
-        "width": 65,
-        "real": false
-      },
-      "physical": {
-        "wind": 5.66,
-        "rain": 0,
-        "temp": 9.9,
-        "humidity": 91,
+        "temp": 27.4,
+        "humidity": 48,
         "pitch": "убитое",
         "real": false
       },
@@ -1274,35 +1052,35 @@
         "xGA": 1.1,
         "xGCross": 0.22,
         "xGShot": 0.09,
-        "savesField": 84,
+        "savesField": 67,
         "conversion": 11,
         "setPieceXG": 0.28,
         "last5": "LLDWW",
         "real": false
       },
       "historical": {
-        "h2hCorners": 8.8,
-        "h2hCards": 4.5,
-        "h2hGoals": 2.5
+        "h2hCorners": 9.5,
+        "h2hCards": 3.5,
+        "h2hGoals": 2.7
       }
     },
     "linked": [
-      "Физика рандом — надо координаты как Bernabeu 40.4530,-3.6883 — сейчас 5.66 м/с рандом",
+      "Физика рандом — надо координаты как Bernabeu 40.4530,-3.6883 — сейчас 2.72 м/с рандом",
       "Тактика рандом — надо парсить https://fbref.com/en/comps/12/La-Liga-Stats Team Stats — сейчас фланги 65% рандом, надо реальные 78% у Реала",
-      "Фланги 65% + низкий блок 55% + сейвы 84% + кросс точность 32% = eff 4.5 — кроссы не долетают → ТМ угловых, если PPDA 9.1 высокий → ТБ",
-      "Ветер 5.66 м/с + дождь 0мм + поле убитое — кроссы не долетают: -4.5 угловых, -1.0 ЖК, -0.75 xG — как Egersund-Åsane ОБОС"
+      "Фланги 65% + низкий блок 55% + сейвы 67% + кросс точность 32% = eff 4.5 — кроссы не долетают → ТМ угловых, если PPDA 9.1 высокий → ТБ",
+      "Ветер 2.72 м/с + дождь 0мм + поле убитое — кроссы не долетают: -4.5 угловых, -1.0 ЖК, -0.75 xG — как Egersund-Åsane ОБОС"
     ],
     "preds": [
       {
         "icon": "🚩",
         "title": "Угловые - 130+ факторов",
-        "pick": "ТБ 9.5 (9.5)",
+        "pick": "ТБ 10.5 (10.5)",
         "coeff": "1.9",
-        "detail": "Фланги 65% RANDOM + eff 4.5 + PPDA 9.1 + блок 55% + ветер 5.66 + дождь 0",
+        "detail": "Фланги 65% RANDOM + eff 4.5 + PPDA 9.1 + блок 55% + ветер 2.72 + дождь 0",
         "reasons": [
           "Фланги 65% база 65% +0.0",
           "eff 4.5 база 10 2.2",
-          "Ветер 5.66 рандом"
+          "Ветер 2.72 рандом"
         ]
       },
       {
@@ -1324,7 +1102,7 @@
         "detail": "xG 1.4 RANDOM 1.8-3.0 vs xGA 1.1",
         "reasons": [
           "xG 1.4 RANDOM",
-          "H2H 2.5"
+          "H2H 2.7"
         ]
       }
     ],
@@ -1332,13 +1110,124 @@
     "isDerby": false
   },
   {
-    "home": "Espanyol",
-    "away": "Celta Vigo",
+    "home": "Stellenbosch",
+    "away": "Milford FC",
     "league": "",
-    "kickoff": "23:00 MSK",
-    "dt": "2026-12-14T23:00:00+03:00",
-    "city": "Espanyol",
-    "venue": "Espanyol",
+    "kickoff": "20:30 MSK",
+    "dt": "2026-12-15T20:30:00+03:00",
+    "city": "Stellenbosch",
+    "venue": "Stellenbosch",
+    "coords": null,
+    "weather": {
+      "wind": 5.12,
+      "rain": 0,
+      "temp": 26.0,
+      "desc": "overcast clouds",
+      "humidity": 53,
+      "real": false
+    },
+    "factors": {
+      "tactical": {
+        "flanks": 65,
+        "crosses": 14,
+        "crossAcc": 32,
+        "effective": 4.5,
+        "ppda": 9.1,
+        "lowBlock": 55,
+        "progPass": 50,
+        "width": 65,
+        "real": false
+      },
+      "physical": {
+        "wind": 5.12,
+        "rain": 0,
+        "temp": 26.0,
+        "humidity": 53,
+        "pitch": "убитое",
+        "real": false
+      },
+      "psychological": {
+        "isDerby": false,
+        "derbyLevel": 0,
+        "real": false
+      },
+      "referee": {
+        "avgCards": 3.8,
+        "strictness": "средний",
+        "foulsPerGame": 26,
+        "name": "",
+        "real": false
+      },
+      "form": {
+        "xG": 1.4,
+        "xGA": 1.1,
+        "xGCross": 0.22,
+        "xGShot": 0.09,
+        "savesField": 61,
+        "conversion": 11,
+        "setPieceXG": 0.28,
+        "last5": "WWLWD",
+        "real": false
+      },
+      "historical": {
+        "h2hCorners": 7.5,
+        "h2hCards": 4.9,
+        "h2hGoals": 3.0
+      }
+    },
+    "linked": [
+      "Физика рандом — надо координаты как Bernabeu 40.4530,-3.6883 — сейчас 5.12 м/с рандом",
+      "Тактика рандом — надо парсить https://fbref.com/en/comps/12/La-Liga-Stats Team Stats — сейчас фланги 65% рандом, надо реальные 78% у Реала",
+      "Фланги 65% + низкий блок 55% + сейвы 61% + кросс точность 32% = eff 4.5 — кроссы не долетают → ТМ угловых, если PPDA 9.1 высокий → ТБ",
+      "Ветер 5.12 м/с + дождь 0мм + поле убитое — кроссы не долетают: -4.5 угловых, -1.0 ЖК, -0.75 xG — как Egersund-Åsane ОБОС"
+    ],
+    "preds": [
+      {
+        "icon": "🚩",
+        "title": "Угловые - 130+ факторов",
+        "pick": "ТБ 9.5 (9.7)",
+        "coeff": "1.9",
+        "detail": "Фланги 65% RANDOM + eff 4.5 + PPDA 9.1 + блок 55% + ветер 5.12 + дождь 0",
+        "reasons": [
+          "Фланги 65% база 65% +0.0",
+          "eff 4.5 база 10 2.2",
+          "Ветер 5.12 рандом"
+        ]
+      },
+      {
+        "icon": "🟨",
+        "title": "ЖК - 130+ факторов",
+        "pick": "ТМ 4.5 (3.8)",
+        "coeff": "1.85",
+        "detail": "Судья средний 3.8 RANDOM 3.2-5.2 + дерби 0/5",
+        "reasons": [
+          "Реф 3.8 RANDOM",
+          "Дерби 0/5"
+        ]
+      },
+      {
+        "icon": "⚽",
+        "title": "Голы - 130+ факторов",
+        "pick": "ТМ 2.5 (1.68)",
+        "coeff": "1.85",
+        "detail": "xG 1.4 RANDOM 1.8-3.0 vs xGA 1.1",
+        "reasons": [
+          "xG 1.4 RANDOM",
+          "H2H 3.0"
+        ]
+      }
+    ],
+    "referee": "",
+    "isDerby": false
+  },
+  {
+    "home": "CE Europa",
+    "away": "Málaga",
+    "league": "",
+    "kickoff": "21:00 MSK",
+    "dt": "2026-12-15T21:00:00+03:00",
+    "city": "CE Europa",
+    "venue": "CE Europa",
     "coords": null,
     "weather": {
       "wind": 3.0,
@@ -1385,22 +1274,22 @@
         "xGA": 1.1,
         "xGCross": 0.22,
         "xGShot": 0.09,
-        "savesField": 81,
+        "savesField": 75,
         "conversion": 11,
         "setPieceXG": 0.28,
-        "last5": "LLDWW",
+        "last5": "WWLWD",
         "real": false
       },
       "historical": {
-        "h2hCorners": 9.9,
-        "h2hCards": 5.3,
-        "h2hGoals": 1.9
+        "h2hCorners": 9.0,
+        "h2hCards": 4.4,
+        "h2hGoals": 2.0
       }
     },
     "linked": [
       "Физика рандом — надо координаты как Bernabeu 40.4530,-3.6883 — сейчас 3.0 м/с рандом",
       "Тактика рандом — надо парсить https://fbref.com/en/comps/12/La-Liga-Stats Team Stats — сейчас фланги 65% рандом, надо реальные 78% у Реала",
-      "Фланги 65% + низкий блок 55% + сейвы 81% + кросс точность 32% = eff 4.5 — кроссы не долетают → ТМ угловых, если PPDA 9.1 высокий → ТБ",
+      "Фланги 65% + низкий блок 55% + сейвы 75% + кросс точность 32% = eff 4.5 — кроссы не долетают → ТМ угловых, если PPDA 9.1 высокий → ТБ",
       "Ветер 3.0 м/с + дождь 0мм + поле хорошее — кроссы не долетают: -4.5 угловых, -1.0 ЖК, -0.75 xG — как Egersund-Åsane ОБОС"
     ],
     "preds": [
@@ -1435,7 +1324,7 @@
         "detail": "xG 1.4 RANDOM 1.8-3.0 vs xGA 1.1",
         "reasons": [
           "xG 1.4 RANDOM",
-          "H2H 1.9"
+          "H2H 2.0"
         ]
       }
     ],
@@ -1443,20 +1332,20 @@
     "isDerby": false
   },
   {
-    "home": "Benfica",
-    "away": "Braga",
+    "home": "Zamora CF",
+    "away": "Real Betis",
     "league": "",
-    "kickoff": "23:15 MSK",
-    "dt": "2026-12-14T23:15:00+03:00",
-    "city": "Benfica",
-    "venue": "Benfica",
+    "kickoff": "21:00 MSK",
+    "dt": "2026-12-15T21:00:00+03:00",
+    "city": "Zamora CF",
+    "venue": "Zamora CF",
     "coords": null,
     "weather": {
-      "wind": 8.23,
-      "rain": 0,
-      "temp": 27.0,
-      "desc": "scattered clouds",
-      "humidity": 54,
+      "wind": 1.44,
+      "rain": 0.25,
+      "temp": 22.3,
+      "desc": "light rain",
+      "humidity": 100,
       "real": false
     },
     "factors": {
@@ -1466,17 +1355,17 @@
         "crossAcc": 32,
         "effective": 4.5,
         "ppda": 9.1,
-        "lowBlock": 55,
+        "lowBlock": 42,
         "progPass": 50,
         "width": 65,
         "real": false
       },
       "physical": {
-        "wind": 8.23,
-        "rain": 0,
-        "temp": 27.0,
-        "humidity": 54,
-        "pitch": "убитое",
+        "wind": 1.44,
+        "rain": 0.25,
+        "temp": 22.3,
+        "humidity": 100,
+        "pitch": "хорошее",
         "real": false
       },
       "psychological": {
@@ -1496,23 +1385,356 @@
         "xGA": 1.1,
         "xGCross": 0.22,
         "xGShot": 0.09,
-        "savesField": 60,
+        "savesField": 72,
+        "conversion": 11,
+        "setPieceXG": 0.28,
+        "last5": "LLDWW",
+        "real": false
+      },
+      "historical": {
+        "h2hCorners": 9.9,
+        "h2hCards": 5.7,
+        "h2hGoals": 1.9
+      }
+    },
+    "linked": [
+      "Физика рандом — надо координаты как Bernabeu 40.4530,-3.6883 — сейчас 1.44 м/с рандом",
+      "Тактика рандом — надо парсить https://fbref.com/en/comps/12/La-Liga-Stats Team Stats — сейчас фланги 65% рандом, надо реальные 78% у Реала",
+      "Фланги 65% + низкий блок 42% + сейвы 72% + кросс точность 32% = eff 4.5 — кроссы не долетают → ТМ угловых, если PPDA 9.1 высокий → ТБ",
+      "Ветер 1.44 м/с + дождь 0.25мм + поле хорошее — кроссы не долетают: -4.5 угловых, -1.0 ЖК, -0.75 xG — как Egersund-Åsane ОБОС"
+    ],
+    "preds": [
+      {
+        "icon": "🚩",
+        "title": "Угловые - 130+ факторов",
+        "pick": "ТБ 10.5 (11.6)",
+        "coeff": "1.9",
+        "detail": "Фланги 65% RANDOM + eff 4.5 + PPDA 9.1 + блок 42% + ветер 1.44 + дождь 0.25",
+        "reasons": [
+          "Фланги 65% база 65% +0.0",
+          "eff 4.5 база 10 2.2",
+          "Ветер 1.44 рандом"
+        ]
+      },
+      {
+        "icon": "🟨",
+        "title": "ЖК - 130+ факторов",
+        "pick": "ТМ 4.5 (3.8)",
+        "coeff": "1.85",
+        "detail": "Судья средний 3.8 RANDOM 3.2-5.2 + дерби 0/5",
+        "reasons": [
+          "Реф 3.8 RANDOM",
+          "Дерби 0/5"
+        ]
+      },
+      {
+        "icon": "⚽",
+        "title": "Голы - 130+ факторов",
+        "pick": "ТМ 2.5 (1.68)",
+        "coeff": "1.85",
+        "detail": "xG 1.4 RANDOM 1.8-3.0 vs xGA 1.1",
+        "reasons": [
+          "xG 1.4 RANDOM",
+          "H2H 1.9"
+        ]
+      }
+    ],
+    "referee": "",
+    "isDerby": false
+  },
+  {
+    "home": "Barnsley",
+    "away": "Milton Keynes Dons",
+    "league": "",
+    "kickoff": "22:45 MSK",
+    "dt": "2026-12-15T22:45:00+03:00",
+    "city": "Barnsley",
+    "venue": "Barnsley",
+    "coords": null,
+    "weather": {
+      "wind": 5.79,
+      "rain": 0,
+      "temp": 13.9,
+      "desc": "overcast clouds",
+      "humidity": 88,
+      "real": false
+    },
+    "factors": {
+      "tactical": {
+        "flanks": 65,
+        "crosses": 14,
+        "crossAcc": 32,
+        "effective": 4.5,
+        "ppda": 9.1,
+        "lowBlock": 55,
+        "progPass": 50,
+        "width": 65,
+        "real": false
+      },
+      "physical": {
+        "wind": 5.79,
+        "rain": 0,
+        "temp": 13.9,
+        "humidity": 88,
+        "pitch": "тяжелое",
+        "real": false
+      },
+      "psychological": {
+        "isDerby": false,
+        "derbyLevel": 0,
+        "real": false
+      },
+      "referee": {
+        "avgCards": 3.8,
+        "strictness": "средний",
+        "foulsPerGame": 26,
+        "name": "",
+        "real": false
+      },
+      "form": {
+        "xG": 1.4,
+        "xGA": 1.1,
+        "xGCross": 0.22,
+        "xGShot": 0.09,
+        "savesField": 70,
+        "conversion": 11,
+        "setPieceXG": 0.28,
+        "last5": "WWLWD",
+        "real": false
+      },
+      "historical": {
+        "h2hCorners": 9.3,
+        "h2hCards": 5.2,
+        "h2hGoals": 1.9
+      }
+    },
+    "linked": [
+      "Физика рандом — надо координаты как Bernabeu 40.4530,-3.6883 — сейчас 5.79 м/с рандом",
+      "Тактика рандом — надо парсить https://fbref.com/en/comps/12/La-Liga-Stats Team Stats — сейчас фланги 65% рандом, надо реальные 78% у Реала",
+      "Фланги 65% + низкий блок 55% + сейвы 70% + кросс точность 32% = eff 4.5 — кроссы не долетают → ТМ угловых, если PPDA 9.1 высокий → ТБ",
+      "Ветер 5.79 м/с + дождь 0мм + поле тяжелое — кроссы не долетают: -4.5 угловых, -1.0 ЖК, -0.75 xG — как Egersund-Åsane ОБОС"
+    ],
+    "preds": [
+      {
+        "icon": "🚩",
+        "title": "Угловые - 130+ факторов",
+        "pick": "ТБ 9.5 (9.5)",
+        "coeff": "1.9",
+        "detail": "Фланги 65% RANDOM + eff 4.5 + PPDA 9.1 + блок 55% + ветер 5.79 + дождь 0",
+        "reasons": [
+          "Фланги 65% база 65% +0.0",
+          "eff 4.5 база 10 2.2",
+          "Ветер 5.79 рандом"
+        ]
+      },
+      {
+        "icon": "🟨",
+        "title": "ЖК - 130+ факторов",
+        "pick": "ТМ 4.5 (3.8)",
+        "coeff": "1.85",
+        "detail": "Судья средний 3.8 RANDOM 3.2-5.2 + дерби 0/5",
+        "reasons": [
+          "Реф 3.8 RANDOM",
+          "Дерби 0/5"
+        ]
+      },
+      {
+        "icon": "⚽",
+        "title": "Голы - 130+ факторов",
+        "pick": "ТМ 2.5 (1.68)",
+        "coeff": "1.85",
+        "detail": "xG 1.4 RANDOM 1.8-3.0 vs xGA 1.1",
+        "reasons": [
+          "xG 1.4 RANDOM",
+          "H2H 1.9"
+        ]
+      }
+    ],
+    "referee": "",
+    "isDerby": false
+  },
+  {
+    "home": "Doncaster Rovers",
+    "away": "Oxford United",
+    "league": "",
+    "kickoff": "22:45 MSK",
+    "dt": "2026-12-15T22:45:00+03:00",
+    "city": "Doncaster Rovers",
+    "venue": "Doncaster Rovers",
+    "coords": null,
+    "weather": {
+      "wind": 5.64,
+      "rain": 0,
+      "temp": 14.1,
+      "desc": "overcast clouds",
+      "humidity": 83,
+      "real": false
+    },
+    "factors": {
+      "tactical": {
+        "flanks": 65,
+        "crosses": 14,
+        "crossAcc": 32,
+        "effective": 4.5,
+        "ppda": 9.1,
+        "lowBlock": 55,
+        "progPass": 50,
+        "width": 65,
+        "real": false
+      },
+      "physical": {
+        "wind": 5.64,
+        "rain": 0,
+        "temp": 14.1,
+        "humidity": 83,
+        "pitch": "отличное",
+        "real": false
+      },
+      "psychological": {
+        "isDerby": false,
+        "derbyLevel": 0,
+        "real": false
+      },
+      "referee": {
+        "avgCards": 3.8,
+        "strictness": "средний",
+        "foulsPerGame": 26,
+        "name": "",
+        "real": false
+      },
+      "form": {
+        "xG": 1.4,
+        "xGA": 1.1,
+        "xGCross": 0.22,
+        "xGShot": 0.09,
+        "savesField": 76,
         "conversion": 11,
         "setPieceXG": 0.28,
         "last5": "WLWDD",
         "real": false
       },
       "historical": {
-        "h2hCorners": 10.8,
-        "h2hCards": 5.6,
-        "h2hGoals": 1.9
+        "h2hCorners": 9.2,
+        "h2hCards": 5.5,
+        "h2hGoals": 2.4
+      }
+    },
+    "linked": [
+      "Физика рандом — надо координаты как Bernabeu 40.4530,-3.6883 — сейчас 5.64 м/с рандом",
+      "Тактика рандом — надо парсить https://fbref.com/en/comps/12/La-Liga-Stats Team Stats — сейчас фланги 65% рандом, надо реальные 78% у Реала",
+      "Фланги 65% + низкий блок 55% + сейвы 76% + кросс точность 32% = eff 4.5 — кроссы не долетают → ТМ угловых, если PPDA 9.1 высокий → ТБ",
+      "Ветер 5.64 м/с + дождь 0мм + поле отличное — кроссы не долетают: -4.5 угловых, -1.0 ЖК, -0.75 xG — как Egersund-Åsane ОБОС"
+    ],
+    "preds": [
+      {
+        "icon": "🚩",
+        "title": "Угловые - 130+ факторов",
+        "pick": "ТБ 9.5 (9.5)",
+        "coeff": "1.9",
+        "detail": "Фланги 65% RANDOM + eff 4.5 + PPDA 9.1 + блок 55% + ветер 5.64 + дождь 0",
+        "reasons": [
+          "Фланги 65% база 65% +0.0",
+          "eff 4.5 база 10 2.2",
+          "Ветер 5.64 рандом"
+        ]
+      },
+      {
+        "icon": "🟨",
+        "title": "ЖК - 130+ факторов",
+        "pick": "ТМ 4.5 (3.8)",
+        "coeff": "1.85",
+        "detail": "Судья средний 3.8 RANDOM 3.2-5.2 + дерби 0/5",
+        "reasons": [
+          "Реф 3.8 RANDOM",
+          "Дерби 0/5"
+        ]
+      },
+      {
+        "icon": "⚽",
+        "title": "Голы - 130+ факторов",
+        "pick": "ТМ 2.5 (1.68)",
+        "coeff": "1.85",
+        "detail": "xG 1.4 RANDOM 1.8-3.0 vs xGA 1.1",
+        "reasons": [
+          "xG 1.4 RANDOM",
+          "H2H 2.4"
+        ]
+      }
+    ],
+    "referee": "",
+    "isDerby": false
+  },
+  {
+    "home": "Peterborough United",
+    "away": "Notts County",
+    "league": "",
+    "kickoff": "22:45 MSK",
+    "dt": "2026-12-15T22:45:00+03:00",
+    "city": "Peterborough United",
+    "venue": "Peterborough United",
+    "coords": null,
+    "weather": {
+      "wind": 8.23,
+      "rain": 0,
+      "temp": 14.0,
+      "desc": "overcast clouds",
+      "humidity": 84,
+      "real": false
+    },
+    "factors": {
+      "tactical": {
+        "flanks": 65,
+        "crosses": 14,
+        "crossAcc": 32,
+        "effective": 4.5,
+        "ppda": 9.1,
+        "lowBlock": 55,
+        "progPass": 50,
+        "width": 65,
+        "real": false
+      },
+      "physical": {
+        "wind": 8.23,
+        "rain": 0,
+        "temp": 14.0,
+        "humidity": 84,
+        "pitch": "тяжелое",
+        "real": false
+      },
+      "psychological": {
+        "isDerby": false,
+        "derbyLevel": 0,
+        "real": false
+      },
+      "referee": {
+        "avgCards": 3.8,
+        "strictness": "средний",
+        "foulsPerGame": 26,
+        "name": "",
+        "real": false
+      },
+      "form": {
+        "xG": 1.4,
+        "xGA": 1.1,
+        "xGCross": 0.22,
+        "xGShot": 0.09,
+        "savesField": 74,
+        "conversion": 11,
+        "setPieceXG": 0.28,
+        "last5": "WWLWD",
+        "real": false
+      },
+      "historical": {
+        "h2hCorners": 10.3,
+        "h2hCards": 5.5,
+        "h2hGoals": 3.3
       }
     },
     "linked": [
       "Физика рандом — надо координаты как Bernabeu 40.4530,-3.6883 — сейчас 8.23 м/с рандом",
       "Тактика рандом — надо парсить https://fbref.com/en/comps/12/La-Liga-Stats Team Stats — сейчас фланги 65% рандом, надо реальные 78% у Реала",
-      "Фланги 65% + низкий блок 55% + сейвы 60% + кросс точность 32% = eff 4.5 — кроссы не долетают → ТМ угловых, если PPDA 9.1 высокий → ТБ",
-      "Ветер 8.23 м/с + дождь 0мм + поле убитое — кроссы не долетают: -4.5 угловых, -1.0 ЖК, -0.75 xG — как Egersund-Åsane ОБОС"
+      "Фланги 65% + низкий блок 55% + сейвы 74% + кросс точность 32% = eff 4.5 — кроссы не долетают → ТМ угловых, если PPDA 9.1 высокий → ТБ",
+      "Ветер 8.23 м/с + дождь 0мм + поле тяжелое — кроссы не долетают: -4.5 угловых, -1.0 ЖК, -0.75 xG — как Egersund-Åsane ОБОС"
     ],
     "preds": [
       {
@@ -1546,7 +1768,7 @@
         "detail": "xG 1.4 RANDOM 1.8-3.0 vs xGA 1.1",
         "reasons": [
           "xG 1.4 RANDOM",
-          "H2H 1.9"
+          "H2H 3.3"
         ]
       }
     ],
@@ -1554,20 +1776,20 @@
     "isDerby": false
   },
   {
-    "home": "Marshall",
-    "away": "Oregon State",
+    "home": "Colchester United",
+    "away": "Port Vale",
     "league": "",
-    "kickoff": "03:00 MSK",
-    "dt": "2026-12-15T03:00:00+03:00",
-    "city": "Marshall",
-    "venue": "Marshall",
+    "kickoff": "22:45 MSK",
+    "dt": "2026-12-15T22:45:00+03:00",
+    "city": "Colchester United",
+    "venue": "Colchester United",
     "coords": null,
     "weather": {
-      "wind": 0.45,
+      "wind": 5.78,
       "rain": 0,
-      "temp": 14.8,
-      "desc": "overcast clouds",
-      "humidity": 91,
+      "temp": 13.4,
+      "desc": "broken clouds",
+      "humidity": 81,
       "real": false
     },
     "factors": {
@@ -1583,11 +1805,11 @@
         "real": false
       },
       "physical": {
-        "wind": 0.45,
+        "wind": 5.78,
         "rain": 0,
-        "temp": 14.8,
-        "humidity": 91,
-        "pitch": "хорошее",
+        "temp": 13.4,
+        "humidity": 81,
+        "pitch": "отличное",
         "real": false
       },
       "psychological": {
@@ -1607,35 +1829,35 @@
         "xGA": 1.1,
         "xGCross": 0.22,
         "xGShot": 0.09,
-        "savesField": 68,
+        "savesField": 76,
         "conversion": 11,
         "setPieceXG": 0.28,
-        "last5": "WLWDD",
+        "last5": "WWLWD",
         "real": false
       },
       "historical": {
-        "h2hCorners": 10.2,
-        "h2hCards": 5.9,
-        "h2hGoals": 2.4
+        "h2hCorners": 9.5,
+        "h2hCards": 3.6,
+        "h2hGoals": 3.1
       }
     },
     "linked": [
-      "Физика рандом — надо координаты как Bernabeu 40.4530,-3.6883 — сейчас 0.45 м/с рандом",
+      "Физика рандом — надо координаты как Bernabeu 40.4530,-3.6883 — сейчас 5.78 м/с рандом",
       "Тактика рандом — надо парсить https://fbref.com/en/comps/12/La-Liga-Stats Team Stats — сейчас фланги 65% рандом, надо реальные 78% у Реала",
-      "Фланги 65% + низкий блок 55% + сейвы 68% + кросс точность 32% = eff 4.5 — кроссы не долетают → ТМ угловых, если PPDA 9.1 высокий → ТБ",
-      "Ветер 0.45 м/с + дождь 0мм + поле хорошее — кроссы не долетают: -4.5 угловых, -1.0 ЖК, -0.75 xG — как Egersund-Åsane ОБОС"
+      "Фланги 65% + низкий блок 55% + сейвы 76% + кросс точность 32% = eff 4.5 — кроссы не долетают → ТМ угловых, если PPDA 9.1 высокий → ТБ",
+      "Ветер 5.78 м/с + дождь 0мм + поле отличное — кроссы не долетают: -4.5 угловых, -1.0 ЖК, -0.75 xG — как Egersund-Åsane ОБОС"
     ],
     "preds": [
       {
         "icon": "🚩",
         "title": "Угловые - 130+ факторов",
-        "pick": "ТБ 10.5 (11.3)",
+        "pick": "ТБ 9.5 (9.5)",
         "coeff": "1.9",
-        "detail": "Фланги 65% RANDOM + eff 4.5 + PPDA 9.1 + блок 55% + ветер 0.45 + дождь 0",
+        "detail": "Фланги 65% RANDOM + eff 4.5 + PPDA 9.1 + блок 55% + ветер 5.78 + дождь 0",
         "reasons": [
           "Фланги 65% база 65% +0.0",
           "eff 4.5 база 10 2.2",
-          "Ветер 0.45 рандом"
+          "Ветер 5.78 рандом"
         ]
       },
       {
@@ -1657,7 +1879,7 @@
         "detail": "xG 1.4 RANDOM 1.8-3.0 vs xGA 1.1",
         "reasons": [
           "xG 1.4 RANDOM",
-          "H2H 2.4"
+          "H2H 3.1"
         ]
       }
     ],
@@ -1665,20 +1887,20 @@
     "isDerby": false
   },
   {
-    "home": "América",
-    "away": "Pumas UNAM",
+    "home": "Barrow",
+    "away": "Forest Green Rovers",
     "league": "",
-    "kickoff": "04:00 MSK",
-    "dt": "2026-12-15T04:00:00+03:00",
-    "city": "América",
-    "venue": "América",
+    "kickoff": "22:45 MSK",
+    "dt": "2026-12-15T22:45:00+03:00",
+    "city": "Barrow",
+    "venue": "Barrow",
     "coords": null,
     "weather": {
-      "wind": 5.04,
+      "wind": 5.14,
       "rain": 0,
-      "temp": 13.5,
-      "desc": "broken clouds",
-      "humidity": 91,
+      "temp": -22.0,
+      "desc": "light snow",
+      "humidity": 77,
       "real": false
     },
     "factors": {
@@ -1694,11 +1916,344 @@
         "real": false
       },
       "physical": {
-        "wind": 5.04,
+        "wind": 5.14,
         "rain": 0,
-        "temp": 13.5,
-        "humidity": 91,
-        "pitch": "тяжелое",
+        "temp": -22.0,
+        "humidity": 77,
+        "pitch": "отличное",
+        "real": false
+      },
+      "psychological": {
+        "isDerby": false,
+        "derbyLevel": 0,
+        "real": false
+      },
+      "referee": {
+        "avgCards": 3.8,
+        "strictness": "средний",
+        "foulsPerGame": 26,
+        "name": "",
+        "real": false
+      },
+      "form": {
+        "xG": 1.4,
+        "xGA": 1.1,
+        "xGCross": 0.22,
+        "xGShot": 0.09,
+        "savesField": 65,
+        "conversion": 11,
+        "setPieceXG": 0.28,
+        "last5": "WWLWD",
+        "real": false
+      },
+      "historical": {
+        "h2hCorners": 10.6,
+        "h2hCards": 5.5,
+        "h2hGoals": 2.3
+      }
+    },
+    "linked": [
+      "Физика рандом — надо координаты как Bernabeu 40.4530,-3.6883 — сейчас 5.14 м/с рандом",
+      "Тактика рандом — надо парсить https://fbref.com/en/comps/12/La-Liga-Stats Team Stats — сейчас фланги 65% рандом, надо реальные 78% у Реала",
+      "Фланги 65% + низкий блок 55% + сейвы 65% + кросс точность 32% = eff 4.5 — кроссы не долетают → ТМ угловых, если PPDA 9.1 высокий → ТБ",
+      "Ветер 5.14 м/с + дождь 0мм + поле отличное — кроссы не долетают: -4.5 угловых, -1.0 ЖК, -0.75 xG — как Egersund-Åsane ОБОС"
+    ],
+    "preds": [
+      {
+        "icon": "🚩",
+        "title": "Угловые - 130+ факторов",
+        "pick": "ТБ 9.5 (9.7)",
+        "coeff": "1.9",
+        "detail": "Фланги 65% RANDOM + eff 4.5 + PPDA 9.1 + блок 55% + ветер 5.14 + дождь 0",
+        "reasons": [
+          "Фланги 65% база 65% +0.0",
+          "eff 4.5 база 10 2.2",
+          "Ветер 5.14 рандом"
+        ]
+      },
+      {
+        "icon": "🟨",
+        "title": "ЖК - 130+ факторов",
+        "pick": "ТМ 4.5 (3.8)",
+        "coeff": "1.85",
+        "detail": "Судья средний 3.8 RANDOM 3.2-5.2 + дерби 0/5",
+        "reasons": [
+          "Реф 3.8 RANDOM",
+          "Дерби 0/5"
+        ]
+      },
+      {
+        "icon": "⚽",
+        "title": "Голы - 130+ факторов",
+        "pick": "ТМ 2.5 (1.68)",
+        "coeff": "1.85",
+        "detail": "xG 1.4 RANDOM 1.8-3.0 vs xGA 1.1",
+        "reasons": [
+          "xG 1.4 RANDOM",
+          "H2H 2.3"
+        ]
+      }
+    ],
+    "referee": "",
+    "isDerby": false
+  },
+  {
+    "home": "Dunfermline Athletic",
+    "away": "Greenock Morton",
+    "league": "",
+    "kickoff": "22:45 MSK",
+    "dt": "2026-12-15T22:45:00+03:00",
+    "city": "Dunfermline Athletic",
+    "venue": "Dunfermline Athletic",
+    "coords": null,
+    "weather": {
+      "wind": 5.14,
+      "rain": 0,
+      "temp": 9.7,
+      "desc": "scattered clouds",
+      "humidity": 90,
+      "real": false
+    },
+    "factors": {
+      "tactical": {
+        "flanks": 65,
+        "crosses": 14,
+        "crossAcc": 32,
+        "effective": 4.5,
+        "ppda": 9.1,
+        "lowBlock": 55,
+        "progPass": 50,
+        "width": 65,
+        "real": false
+      },
+      "physical": {
+        "wind": 5.14,
+        "rain": 0,
+        "temp": 9.7,
+        "humidity": 90,
+        "pitch": "убитое",
+        "real": false
+      },
+      "psychological": {
+        "isDerby": false,
+        "derbyLevel": 0,
+        "real": false
+      },
+      "referee": {
+        "avgCards": 3.8,
+        "strictness": "средний",
+        "foulsPerGame": 26,
+        "name": "",
+        "real": false
+      },
+      "form": {
+        "xG": 1.4,
+        "xGA": 1.1,
+        "xGCross": 0.22,
+        "xGShot": 0.09,
+        "savesField": 77,
+        "conversion": 11,
+        "setPieceXG": 0.28,
+        "last5": "LLDWW",
+        "real": false
+      },
+      "historical": {
+        "h2hCorners": 8.9,
+        "h2hCards": 4.7,
+        "h2hGoals": 1.8
+      }
+    },
+    "linked": [
+      "Физика рандом — надо координаты как Bernabeu 40.4530,-3.6883 — сейчас 5.14 м/с рандом",
+      "Тактика рандом — надо парсить https://fbref.com/en/comps/12/La-Liga-Stats Team Stats — сейчас фланги 65% рандом, надо реальные 78% у Реала",
+      "Фланги 65% + низкий блок 55% + сейвы 77% + кросс точность 32% = eff 4.5 — кроссы не долетают → ТМ угловых, если PPDA 9.1 высокий → ТБ",
+      "Ветер 5.14 м/с + дождь 0мм + поле убитое — кроссы не долетают: -4.5 угловых, -1.0 ЖК, -0.75 xG — как Egersund-Åsane ОБОС"
+    ],
+    "preds": [
+      {
+        "icon": "🚩",
+        "title": "Угловые - 130+ факторов",
+        "pick": "ТБ 9.5 (9.7)",
+        "coeff": "1.9",
+        "detail": "Фланги 65% RANDOM + eff 4.5 + PPDA 9.1 + блок 55% + ветер 5.14 + дождь 0",
+        "reasons": [
+          "Фланги 65% база 65% +0.0",
+          "eff 4.5 база 10 2.2",
+          "Ветер 5.14 рандом"
+        ]
+      },
+      {
+        "icon": "🟨",
+        "title": "ЖК - 130+ факторов",
+        "pick": "ТМ 4.5 (3.8)",
+        "coeff": "1.85",
+        "detail": "Судья средний 3.8 RANDOM 3.2-5.2 + дерби 0/5",
+        "reasons": [
+          "Реф 3.8 RANDOM",
+          "Дерби 0/5"
+        ]
+      },
+      {
+        "icon": "⚽",
+        "title": "Голы - 130+ факторов",
+        "pick": "ТМ 2.5 (1.68)",
+        "coeff": "1.85",
+        "detail": "xG 1.4 RANDOM 1.8-3.0 vs xGA 1.1",
+        "reasons": [
+          "xG 1.4 RANDOM",
+          "H2H 1.8"
+        ]
+      }
+    ],
+    "referee": "",
+    "isDerby": false
+  },
+  {
+    "home": "Manchester City",
+    "away": "Bradford City",
+    "league": "",
+    "kickoff": "23:00 MSK",
+    "dt": "2026-12-15T23:00:00+03:00",
+    "city": "Manchester City",
+    "venue": "Manchester City",
+    "coords": null,
+    "weather": {
+      "wind": 4.63,
+      "rain": 0,
+      "temp": 14.7,
+      "desc": "few clouds",
+      "humidity": 83,
+      "real": false
+    },
+    "factors": {
+      "tactical": {
+        "flanks": 65,
+        "crosses": 14,
+        "crossAcc": 32,
+        "effective": 4.5,
+        "ppda": 9.1,
+        "lowBlock": 55,
+        "progPass": 50,
+        "width": 65,
+        "real": false
+      },
+      "physical": {
+        "wind": 4.63,
+        "rain": 0,
+        "temp": 14.7,
+        "humidity": 83,
+        "pitch": "отличное",
+        "real": false
+      },
+      "psychological": {
+        "isDerby": false,
+        "derbyLevel": 0,
+        "real": false
+      },
+      "referee": {
+        "avgCards": 3.8,
+        "strictness": "средний",
+        "foulsPerGame": 26,
+        "name": "",
+        "real": false
+      },
+      "form": {
+        "xG": 1.4,
+        "xGA": 1.1,
+        "xGCross": 0.22,
+        "xGShot": 0.09,
+        "savesField": 81,
+        "conversion": 11,
+        "setPieceXG": 0.28,
+        "last5": "LLDWW",
+        "real": false
+      },
+      "historical": {
+        "h2hCorners": 10.2,
+        "h2hCards": 3.8,
+        "h2hGoals": 3.3
+      }
+    },
+    "linked": [
+      "Физика рандом — надо координаты как Bernabeu 40.4530,-3.6883 — сейчас 4.63 м/с рандом",
+      "Тактика рандом — надо парсить https://fbref.com/en/comps/12/La-Liga-Stats Team Stats — сейчас фланги 65% рандом, надо реальные 78% у Реала",
+      "Фланги 65% + низкий блок 55% + сейвы 81% + кросс точность 32% = eff 4.5 — кроссы не долетают → ТМ угловых, если PPDA 9.1 высокий → ТБ",
+      "Ветер 4.63 м/с + дождь 0мм + поле отличное — кроссы не долетают: -4.5 угловых, -1.0 ЖК, -0.75 xG — как Egersund-Åsane ОБОС"
+    ],
+    "preds": [
+      {
+        "icon": "🚩",
+        "title": "Угловые - 130+ факторов",
+        "pick": "ТБ 9.5 (9.9)",
+        "coeff": "1.9",
+        "detail": "Фланги 65% RANDOM + eff 4.5 + PPDA 9.1 + блок 55% + ветер 4.63 + дождь 0",
+        "reasons": [
+          "Фланги 65% база 65% +0.0",
+          "eff 4.5 база 10 2.2",
+          "Ветер 4.63 рандом"
+        ]
+      },
+      {
+        "icon": "🟨",
+        "title": "ЖК - 130+ факторов",
+        "pick": "ТМ 4.5 (3.8)",
+        "coeff": "1.85",
+        "detail": "Судья средний 3.8 RANDOM 3.2-5.2 + дерби 0/5",
+        "reasons": [
+          "Реф 3.8 RANDOM",
+          "Дерби 0/5"
+        ]
+      },
+      {
+        "icon": "⚽",
+        "title": "Голы - 130+ факторов",
+        "pick": "ТМ 2.5 (1.68)",
+        "coeff": "1.85",
+        "detail": "xG 1.4 RANDOM 1.8-3.0 vs xGA 1.1",
+        "reasons": [
+          "xG 1.4 RANDOM",
+          "H2H 3.3"
+        ]
+      }
+    ],
+    "referee": "",
+    "isDerby": false
+  },
+  {
+    "home": "Antequera CF",
+    "away": "Villarreal",
+    "league": "",
+    "kickoff": "23:00 MSK",
+    "dt": "2026-12-15T23:00:00+03:00",
+    "city": "Antequera CF",
+    "venue": "Antequera CF",
+    "coords": null,
+    "weather": {
+      "wind": 2.79,
+      "rain": 0,
+      "temp": 17.3,
+      "desc": "broken clouds",
+      "humidity": 41,
+      "real": false
+    },
+    "factors": {
+      "tactical": {
+        "flanks": 65,
+        "crosses": 14,
+        "crossAcc": 32,
+        "effective": 4.5,
+        "ppda": 9.1,
+        "lowBlock": 55,
+        "progPass": 50,
+        "width": 65,
+        "real": false
+      },
+      "physical": {
+        "wind": 2.79,
+        "rain": 0,
+        "temp": 17.3,
+        "humidity": 41,
+        "pitch": "отличное",
         "real": false
       },
       "psychological": {
@@ -1721,32 +2276,365 @@
         "savesField": 61,
         "conversion": 11,
         "setPieceXG": 0.28,
-        "last5": "LLDWW",
+        "last5": "WLWDD",
         "real": false
       },
       "historical": {
-        "h2hCorners": 10.0,
-        "h2hCards": 4.8,
-        "h2hGoals": 2.6
+        "h2hCorners": 11.5,
+        "h2hCards": 5.2,
+        "h2hGoals": 2.7
       }
     },
     "linked": [
-      "Физика рандом — надо координаты как Bernabeu 40.4530,-3.6883 — сейчас 5.04 м/с рандом",
+      "Физика рандом — надо координаты как Bernabeu 40.4530,-3.6883 — сейчас 2.79 м/с рандом",
       "Тактика рандом — надо парсить https://fbref.com/en/comps/12/La-Liga-Stats Team Stats — сейчас фланги 65% рандом, надо реальные 78% у Реала",
       "Фланги 65% + низкий блок 55% + сейвы 61% + кросс точность 32% = eff 4.5 — кроссы не долетают → ТМ угловых, если PPDA 9.1 высокий → ТБ",
-      "Ветер 5.04 м/с + дождь 0мм + поле тяжелое — кроссы не долетают: -4.5 угловых, -1.0 ЖК, -0.75 xG — как Egersund-Åsane ОБОС"
+      "Ветер 2.79 м/с + дождь 0мм + поле отличное — кроссы не долетают: -4.5 угловых, -1.0 ЖК, -0.75 xG — как Egersund-Åsane ОБОС"
     ],
     "preds": [
       {
         "icon": "🚩",
         "title": "Угловые - 130+ факторов",
-        "pick": "ТБ 9.5 (9.7)",
+        "pick": "ТБ 10.5 (10.5)",
         "coeff": "1.9",
-        "detail": "Фланги 65% RANDOM + eff 4.5 + PPDA 9.1 + блок 55% + ветер 5.04 + дождь 0",
+        "detail": "Фланги 65% RANDOM + eff 4.5 + PPDA 9.1 + блок 55% + ветер 2.79 + дождь 0",
         "reasons": [
           "Фланги 65% база 65% +0.0",
           "eff 4.5 база 10 2.2",
-          "Ветер 5.04 рандом"
+          "Ветер 2.79 рандом"
+        ]
+      },
+      {
+        "icon": "🟨",
+        "title": "ЖК - 130+ факторов",
+        "pick": "ТМ 4.5 (3.8)",
+        "coeff": "1.85",
+        "detail": "Судья средний 3.8 RANDOM 3.2-5.2 + дерби 0/5",
+        "reasons": [
+          "Реф 3.8 RANDOM",
+          "Дерби 0/5"
+        ]
+      },
+      {
+        "icon": "⚽",
+        "title": "Голы - 130+ факторов",
+        "pick": "ТМ 2.5 (1.68)",
+        "coeff": "1.85",
+        "detail": "xG 1.4 RANDOM 1.8-3.0 vs xGA 1.1",
+        "reasons": [
+          "xG 1.4 RANDOM",
+          "H2H 2.7"
+        ]
+      }
+    ],
+    "referee": "",
+    "isDerby": false
+  },
+  {
+    "home": "FC Cartagena",
+    "away": "Sevilla",
+    "league": "",
+    "kickoff": "23:00 MSK",
+    "dt": "2026-12-15T23:00:00+03:00",
+    "city": "FC Cartagena",
+    "venue": "FC Cartagena",
+    "coords": null,
+    "weather": {
+      "wind": 3.0,
+      "rain": 0,
+      "temp": 18.0,
+      "desc": "",
+      "humidity": 65,
+      "real": false
+    },
+    "factors": {
+      "tactical": {
+        "flanks": 65,
+        "crosses": 14,
+        "crossAcc": 32,
+        "effective": 4.5,
+        "ppda": 9.1,
+        "lowBlock": 55,
+        "progPass": 50,
+        "width": 65,
+        "real": false
+      },
+      "physical": {
+        "wind": 3.0,
+        "rain": 0,
+        "temp": 18.0,
+        "humidity": 65,
+        "pitch": "отличное",
+        "real": false
+      },
+      "psychological": {
+        "isDerby": false,
+        "derbyLevel": 0,
+        "real": false
+      },
+      "referee": {
+        "avgCards": 3.8,
+        "strictness": "средний",
+        "foulsPerGame": 26,
+        "name": "",
+        "real": false
+      },
+      "form": {
+        "xG": 1.4,
+        "xGA": 1.1,
+        "xGCross": 0.22,
+        "xGShot": 0.09,
+        "savesField": 81,
+        "conversion": 11,
+        "setPieceXG": 0.28,
+        "last5": "WWLWD",
+        "real": false
+      },
+      "historical": {
+        "h2hCorners": 9.8,
+        "h2hCards": 5.7,
+        "h2hGoals": 3.1
+      }
+    },
+    "linked": [
+      "Физика рандом — надо координаты как Bernabeu 40.4530,-3.6883 — сейчас 3.0 м/с рандом",
+      "Тактика рандом — надо парсить https://fbref.com/en/comps/12/La-Liga-Stats Team Stats — сейчас фланги 65% рандом, надо реальные 78% у Реала",
+      "Фланги 65% + низкий блок 55% + сейвы 81% + кросс точность 32% = eff 4.5 — кроссы не долетают → ТМ угловых, если PPDA 9.1 высокий → ТБ",
+      "Ветер 3.0 м/с + дождь 0мм + поле отличное — кроссы не долетают: -4.5 угловых, -1.0 ЖК, -0.75 xG — как Egersund-Åsane ОБОС"
+    ],
+    "preds": [
+      {
+        "icon": "🚩",
+        "title": "Угловые - 130+ факторов",
+        "pick": "ТБ 10.5 (10.4)",
+        "coeff": "1.9",
+        "detail": "Фланги 65% RANDOM + eff 4.5 + PPDA 9.1 + блок 55% + ветер 3.0 + дождь 0",
+        "reasons": [
+          "Фланги 65% база 65% +0.0",
+          "eff 4.5 база 10 2.2",
+          "Ветер 3.0 рандом"
+        ]
+      },
+      {
+        "icon": "🟨",
+        "title": "ЖК - 130+ факторов",
+        "pick": "ТМ 4.5 (3.8)",
+        "coeff": "1.85",
+        "detail": "Судья средний 3.8 RANDOM 3.2-5.2 + дерби 0/5",
+        "reasons": [
+          "Реф 3.8 RANDOM",
+          "Дерби 0/5"
+        ]
+      },
+      {
+        "icon": "⚽",
+        "title": "Голы - 130+ факторов",
+        "pick": "ТМ 2.5 (1.68)",
+        "coeff": "1.85",
+        "detail": "xG 1.4 RANDOM 1.8-3.0 vs xGA 1.1",
+        "reasons": [
+          "xG 1.4 RANDOM",
+          "H2H 3.1"
+        ]
+      }
+    ],
+    "referee": "",
+    "isDerby": false
+  },
+  {
+    "home": "Real Zaragoza",
+    "away": "Barcelona",
+    "league": "",
+    "kickoff": "23:00 MSK",
+    "dt": "2026-12-15T23:00:00+03:00",
+    "city": "Real Zaragoza",
+    "venue": "Real Zaragoza",
+    "coords": null,
+    "weather": {
+      "wind": 4.52,
+      "rain": 0.61,
+      "temp": 24.7,
+      "desc": "light rain",
+      "humidity": 86,
+      "real": false
+    },
+    "factors": {
+      "tactical": {
+        "flanks": 78,
+        "crosses": 24,
+        "crossAcc": 38,
+        "effective": 9.1,
+        "ppda": 8.2,
+        "lowBlock": 55,
+        "progPass": 62,
+        "width": 71,
+        "real": true
+      },
+      "physical": {
+        "wind": 4.52,
+        "rain": 0.61,
+        "temp": 24.7,
+        "humidity": 86,
+        "pitch": "тяжелое",
+        "real": false
+      },
+      "psychological": {
+        "isDerby": false,
+        "derbyLevel": 0,
+        "real": false
+      },
+      "referee": {
+        "avgCards": 3.8,
+        "strictness": "средний",
+        "foulsPerGame": 26,
+        "name": "",
+        "real": false
+      },
+      "form": {
+        "xG": 1.4,
+        "xGA": 1.1,
+        "xGCross": 0.22,
+        "xGShot": 0.09,
+        "savesField": 82,
+        "conversion": 11,
+        "setPieceXG": 0.28,
+        "last5": "LLDWW",
+        "real": false
+      },
+      "historical": {
+        "h2hCorners": 7.7,
+        "h2hCards": 4.4,
+        "h2hGoals": 2.8
+      }
+    },
+    "linked": [
+      "Физика рандом — надо координаты как Bernabeu 40.4530,-3.6883 — сейчас 4.52 м/с рандом",
+      "Тактика РЕАЛЬНАЯ — FBref FBref Real 78% — фланги 78% реальные, не рандом 58-84%",
+      "Фланги 78% + низкий блок 55% + сейвы 82% + кросс точность 38% = eff 9.1 — кроссы не долетают → ТМ угловых, если PPDA 8.2 высокий → ТБ",
+      "Ветер 4.52 м/с + дождь 0.61мм + поле тяжелое — кроссы не долетают: -4.5 угловых, -1.0 ЖК, -0.75 xG — как Egersund-Åsane ОБОС"
+    ],
+    "preds": [
+      {
+        "icon": "🚩",
+        "title": "Угловые - 130+ факторов",
+        "pick": "ТБ 9.5 (8.8)",
+        "coeff": "1.9",
+        "detail": "Фланги 78% REAL + eff 9.1 + PPDA 8.2 + блок 55% + ветер 4.52 + дождь 0.61",
+        "reasons": [
+          "Фланги 78% база 65% +1.3",
+          "eff 9.1 база 10 0.4",
+          "Ветер 4.52 рандом"
+        ]
+      },
+      {
+        "icon": "🟨",
+        "title": "ЖК - 130+ факторов",
+        "pick": "ТМ 4.5 (3.8)",
+        "coeff": "1.85",
+        "detail": "Судья средний 3.8 RANDOM 3.2-5.2 + дерби 0/5",
+        "reasons": [
+          "Реф 3.8 RANDOM",
+          "Дерби 0/5"
+        ]
+      },
+      {
+        "icon": "⚽",
+        "title": "Голы - 130+ факторов",
+        "pick": "ТМ 2.5 (1.68)",
+        "coeff": "1.85",
+        "detail": "xG 1.4 RANDOM 1.8-3.0 vs xGA 1.1",
+        "reasons": [
+          "xG 1.4 RANDOM",
+          "H2H 2.8"
+        ]
+      }
+    ],
+    "referee": "",
+    "isDerby": false
+  },
+  {
+    "home": "Bologna",
+    "away": "Palermo",
+    "league": "",
+    "kickoff": "23:00 MSK",
+    "dt": "2026-12-15T23:00:00+03:00",
+    "city": "Bologna",
+    "venue": "Bologna",
+    "coords": null,
+    "weather": {
+      "wind": 1.03,
+      "rain": 0,
+      "temp": 8.1,
+      "desc": "clear sky",
+      "humidity": 72,
+      "real": false
+    },
+    "factors": {
+      "tactical": {
+        "flanks": 65,
+        "crosses": 14,
+        "crossAcc": 32,
+        "effective": 4.5,
+        "ppda": 9.1,
+        "lowBlock": 55,
+        "progPass": 50,
+        "width": 65,
+        "real": false
+      },
+      "physical": {
+        "wind": 1.03,
+        "rain": 0,
+        "temp": 8.1,
+        "humidity": 72,
+        "pitch": "тяжелое",
+        "real": false
+      },
+      "psychological": {
+        "isDerby": false,
+        "derbyLevel": 0,
+        "real": false
+      },
+      "referee": {
+        "avgCards": 3.8,
+        "strictness": "средний",
+        "foulsPerGame": 26,
+        "name": "",
+        "real": false
+      },
+      "form": {
+        "xG": 1.4,
+        "xGA": 1.1,
+        "xGCross": 0.22,
+        "xGShot": 0.09,
+        "savesField": 64,
+        "conversion": 11,
+        "setPieceXG": 0.28,
+        "last5": "WLWDD",
+        "real": false
+      },
+      "historical": {
+        "h2hCorners": 9.5,
+        "h2hCards": 4.5,
+        "h2hGoals": 2.6
+      }
+    },
+    "linked": [
+      "Физика рандом — надо координаты как Bernabeu 40.4530,-3.6883 — сейчас 1.03 м/с рандом",
+      "Тактика рандом — надо парсить https://fbref.com/en/comps/12/La-Liga-Stats Team Stats — сейчас фланги 65% рандом, надо реальные 78% у Реала",
+      "Фланги 65% + низкий блок 55% + сейвы 64% + кросс точность 32% = eff 4.5 — кроссы не долетают → ТМ угловых, если PPDA 9.1 высокий → ТБ",
+      "Ветер 1.03 м/с + дождь 0мм + поле тяжелое — кроссы не долетают: -4.5 угловых, -1.0 ЖК, -0.75 xG — как Egersund-Åsane ОБОС"
+    ],
+    "preds": [
+      {
+        "icon": "🚩",
+        "title": "Угловые - 130+ факторов",
+        "pick": "ТБ 10.5 (11.1)",
+        "coeff": "1.9",
+        "detail": "Фланги 65% RANDOM + eff 4.5 + PPDA 9.1 + блок 55% + ветер 1.03 + дождь 0",
+        "reasons": [
+          "Фланги 65% база 65% +0.0",
+          "eff 4.5 база 10 2.2",
+          "Ветер 1.03 рандом"
         ]
       },
       {
@@ -1769,6 +2657,117 @@
         "reasons": [
           "xG 1.4 RANDOM",
           "H2H 2.6"
+        ]
+      }
+    ],
+    "referee": "",
+    "isDerby": false
+  },
+  {
+    "home": "América de Cali",
+    "away": "Once Caldas",
+    "league": "",
+    "kickoff": "03:30 MSK",
+    "dt": "2026-12-16T03:30:00+03:00",
+    "city": "América de Cali",
+    "venue": "América de Cali",
+    "coords": null,
+    "weather": {
+      "wind": 4.84,
+      "rain": 0,
+      "temp": 23.9,
+      "desc": "clear sky",
+      "humidity": 47,
+      "real": false
+    },
+    "factors": {
+      "tactical": {
+        "flanks": 65,
+        "crosses": 14,
+        "crossAcc": 32,
+        "effective": 4.5,
+        "ppda": 9.1,
+        "lowBlock": 55,
+        "progPass": 50,
+        "width": 65,
+        "real": false
+      },
+      "physical": {
+        "wind": 4.84,
+        "rain": 0,
+        "temp": 23.9,
+        "humidity": 47,
+        "pitch": "тяжелое",
+        "real": false
+      },
+      "psychological": {
+        "isDerby": false,
+        "derbyLevel": 0,
+        "real": false
+      },
+      "referee": {
+        "avgCards": 3.8,
+        "strictness": "средний",
+        "foulsPerGame": 26,
+        "name": "",
+        "real": false
+      },
+      "form": {
+        "xG": 1.4,
+        "xGA": 1.1,
+        "xGCross": 0.22,
+        "xGShot": 0.09,
+        "savesField": 67,
+        "conversion": 11,
+        "setPieceXG": 0.28,
+        "last5": "LLDWW",
+        "real": false
+      },
+      "historical": {
+        "h2hCorners": 7.7,
+        "h2hCards": 3.9,
+        "h2hGoals": 2.0
+      }
+    },
+    "linked": [
+      "Физика рандом — надо координаты как Bernabeu 40.4530,-3.6883 — сейчас 4.84 м/с рандом",
+      "Тактика рандом — надо парсить https://fbref.com/en/comps/12/La-Liga-Stats Team Stats — сейчас фланги 65% рандом, надо реальные 78% у Реала",
+      "Фланги 65% + низкий блок 55% + сейвы 67% + кросс точность 32% = eff 4.5 — кроссы не долетают → ТМ угловых, если PPDA 9.1 высокий → ТБ",
+      "Ветер 4.84 м/с + дождь 0мм + поле тяжелое — кроссы не долетают: -4.5 угловых, -1.0 ЖК, -0.75 xG — как Egersund-Åsane ОБОС"
+    ],
+    "preds": [
+      {
+        "icon": "🚩",
+        "title": "Угловые - 130+ факторов",
+        "pick": "ТБ 9.5 (9.8)",
+        "coeff": "1.9",
+        "detail": "Фланги 65% RANDOM + eff 4.5 + PPDA 9.1 + блок 55% + ветер 4.84 + дождь 0",
+        "reasons": [
+          "Фланги 65% база 65% +0.0",
+          "eff 4.5 база 10 2.2",
+          "Ветер 4.84 рандом"
+        ]
+      },
+      {
+        "icon": "🟨",
+        "title": "ЖК - 130+ факторов",
+        "pick": "ТМ 4.5 (3.8)",
+        "coeff": "1.85",
+        "detail": "Судья средний 3.8 RANDOM 3.2-5.2 + дерби 0/5",
+        "reasons": [
+          "Реф 3.8 RANDOM",
+          "Дерби 0/5"
+        ]
+      },
+      {
+        "icon": "⚽",
+        "title": "Голы - 130+ факторов",
+        "pick": "ТМ 2.5 (1.68)",
+        "coeff": "1.85",
+        "detail": "xG 1.4 RANDOM 1.8-3.0 vs xGA 1.1",
+        "reasons": [
+          "xG 1.4 RANDOM",
+          "H2H 2.0"
         ]
       }
     ],
